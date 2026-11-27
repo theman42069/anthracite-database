@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anthracite Colliery Database</title>
+  <meta name="description" content="Collieries, patch towns, photos, railroads and mine deaths of Pennsylvania's anthracite region, each with its source.">
+  <link rel="icon" href="icons/headframe.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#16181b">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#places">
+      <img src="icons/headframe.svg" alt="" width="28" height="28">
+      <span class="brand-text">
+        <span class="brand-title">Anthracite Colliery Database</span>
+        <span class="brand-sub">Pennsylvania's hard-coal region, with sources</span>
+      </span>
+    </a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#places" data-view="places">Places</a>
+      <a href="#companies" data-view="companies">Companies</a>
+      <a href="#photos" data-view="photos">Photos</a>
+      <a href="#memorial" data-view="memorial">Memorial</a>
+      <a href="#railroads" data-view="railroads">Railroads</a>
+      <a href="#timeline" data-view="timeline">Timeline</a>
+      <a href="#charts" data-view="charts">Charts</a>
+      <a href="#search" data-view="search">Search</a>
+      <a href="#sources" data-view="sources">Sources</a>
+      <a href="#data" data-view="data">Data</a>
+      <a href="#about" data-view="about">About</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div id="status" class="status" role="status" hidden></div>
+
+    <!-- ============================================================ places -->
+    <section id="view-places" class="view" hidden>
+      <div class="places-layout">
+        <aside class="sidebar">
+          <label for="place-filter" class="visually-hidden">Search places by any name</label>
+          <input id="place-filter" class="search" type="search" placeholder="Search any name, old or new…" autocomplete="off">
+          <fieldset class="type-filter">
+            <legend>Show</legend>
+            <div id="type-filter"></div>
+          </fieldset>
+          <p id="place-count" class="muted small"></p>
+          <ul id="place-list" class="place-list"></ul>
+          <button id="place-more" class="more" type="button" hidden>Show more</button>
+        </aside>
+        <div id="map" class="map" role="region" aria-label="Map of places"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================ one place -->
+    <section id="view-place" class="view page" hidden>
+      <p><a href="#places" class="back">← All places</a></p>
+      <article id="place-detail"></article>
+    </section>
+
+    <!-- ============================================================ companies -->
+    <section id="view-companies" class="view page" hidden>
+      <h1>Companies</h1>
+      <p class="intro">The firms, partnerships and people that ran the collieries, as the colliery records name them. Spellings of the same name are merged; names that may be the same firm but are spelled differently in the sources are kept apart.</p>
+      <div class="filters">
+        <label>Search <input id="company-filter" class="search" type="search" placeholder="Company or colliery name…" autocomplete="off"></label>
+        <label class="check"><input id="company-facts-only" type="checkbox"> Only companies with cited facts</label>
+      </div>
+      <p id="company-count" class="muted small"></p>
+      <ul id="company-list" class="plain-list companies"></ul>
+    </section>
+
+    <!-- ============================================================ one company -->
+    <section id="view-company" class="view page" hidden>
+      <p><a href="#companies" class="back">← All companies</a></p>
+      <article id="company-detail"></article>
+    </section>
+
+    <!-- ============================================================ photos -->
+    <section id="view-photos" class="view page wide" hidden>
+      <h1>Photos</h1>
+      <p class="intro">Every photo in the database with its own credit. A license of <em>unknown</em> means nobody has confirmed who owns it.</p>
+      <div class="filters">
+        <label>Search <input id="photo-filter" class="search" type="search" placeholder="Caption, credit or place…" autocomplete="off"></label>
+        <label>License
+          <select id="photo-license">
+            <option value="">Any</option>
+            <option value="public domain">Public domain</option>
+            <option value="permission">Permission</option>
+            <option value="own">Own</option>
+            <option value="unknown">Unknown</option>
+          </select>
+        </label>
+        <label class="check"><input id="photo-noplace" type="checkbox"> Only photos with no place</label>
+      </div>
+      <p id="photo-count" class="muted small"></p>
+      <div id="photo-grid" class="photo-grid"></div>
+    </section>
+
+    <!-- ============================================================ memorial -->
+    <section id="view-memorial" class="view page wide" hidden>
+      <h1>Memorial</h1>
+      <p class="intro">Men and boys killed at these collieries, as named in surviving records. Names are spelled as the source spells them; a blank means the record doesn't say.</p>
+      <p class="muted small">Every year from 1899 to 1918 and 1924 to 1972 is covered by the state accident registers. 1919 to 1923 comes from local newspaper reports and is not complete. For 1869 to 1898 the names come from the inspectors' yearly reports and genealogy transcriptions, which are complete for most Northumberland County years but have gaps elsewhere.</p>
+      <aside id="on-this-day" class="on-this-day"></aside>
+      <div class="filters">
+        <label>Search <input id="death-filter" class="search" type="search" placeholder="Name, job or what happened…" autocomplete="off"></label>
+        <label>Colliery <select id="death-place"><option value="">All collieries</option></select></label>
+        <label>From <input id="death-from" type="number" min="1800" max="2000" placeholder="year" class="year"></label>
+        <label>To <input id="death-to" type="number" min="1800" max="2000" placeholder="year" class="year"></label>
+      </div>
+      <p id="death-count" class="muted small"></p>
+      <div class="table-wrap">
+        <table class="deaths">
+          <thead><tr><th>Date</th><th>Name</th><th>Age</th><th>Job</th><th>Colliery</th><th>What happened</th><th>Source</th></tr></thead>
+          <tbody id="death-rows"></tbody>
+        </table>
+      </div>
+      <button id="death-more" class="more" type="button" hidden>Show more</button>
+      <h2>Counted but not named</h2>
+      <ul id="unnamed" class="plain-list"></ul>
+    </section>
+
+    <!-- ============================================================ one person -->
+    <section id="view-person" class="view page" hidden>
+      <p><a href="#memorial" class="back">← Memorial</a></p>
+      <article id="person-detail"></article>
+    </section>
+
+    <!-- ============================================================ railroads -->
+    <section id="view-railroads" class="view page" hidden>
+      <h1>Railroads</h1>
+      <p class="intro">The railroad companies that ran lines through the region. A colliery is listed under a railroad only when a traced line records both; most colliery spurs don't yet have a known owner.</p>
+      <div id="railroad-list"></div>
+    </section>
+
+    <!-- ============================================================ sources -->
+    <section id="view-timeline" class="view page wide" hidden>
+      <h1>Timeline</h1>
+      <p class="intro">When each colliery worked, from its opening to its closing year. Click a name to open the colliery.</p>
+      <div class="tl-legend"><span><b class="tl-bar"></b> Working years from the colliery record</span>
+        <span><b class="tl-bar approx"></b> Dates estimated</span><span><b class="tl-bar open-end"></b> Closing year not known</span>
+        <span><s class="tl-spike"></s> Tons in a year with state report figures (taller = more)</span></div>
+      <div class="filters">
+        <label>Find <input id="timeline-filter" class="search" type="search" placeholder="Colliery name…" autocomplete="off"></label>
+        <label>Order <select id="timeline-sort"><option value="opened">Oldest first</option><option value="closed">Last to close first</option><option value="name">A to Z</option><option value="tons">Most coal recorded</option></select></label>
+      </div>
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <section id="view-charts" class="view page wide" hidden>
+      <h1>Charts</h1>
+      <p class="intro">All the collieries in this database together, year by year, from the state mine reports' tables. Only years whose report tables have been read are shown, and only collieries in this database are counted, so these are not totals for the whole coal field.</p>
+      <h2>Coal and workers, all collieries</h2>
+      <div id="region-chart"></div>
+      <h2 id="compare">Compare collieries</h2>
+      <div class="filters compare-pick">
+        <label><span class="key" style="background:#d4a24c"></span><select id="cmp-1"></select></label>
+        <label><span class="key" style="background:#7fb3d5"></span><select id="cmp-2"></select></label>
+        <label><span class="key" style="background:#9ccc8a"></span><select id="cmp-3"></select></label>
+        <label><span class="key" style="background:#e07a7a"></span><select id="cmp-4"></select></label>
+        <label>Show <select id="cmp-measure"><option value="tons">Tons of coal</option><option value="emp">Employees</option></select></label>
+      </div>
+      <div id="cmp-chart"></div>
+    </section>
+
+    <section id="view-search" class="view page" hidden>
+      <h1>Search everything</h1>
+      <p class="intro">Searches company facts, the inspectors' colliery descriptions, colliery history notes, photo captions and memorial records.</p>
+      <div class="filters"><label>Search <input id="search-q" class="search" type="search" placeholder="A name, a vein, a year…" autocomplete="off"></label></div>
+      <p id="search-count" class="muted small"></p>
+      <ol id="search-results" class="plain-list search-results"></ol>
+    </section>
+
+    <section id="view-data" class="view page" hidden>
+      <h1>Download the data</h1>
+      <p class="intro">Everything on this site, as files. CSV files open in Excel or any spreadsheet; the GeoJSON opens in GIS programs and online map tools.</p>
+      <ul class="plain-list downloads">
+        <li><a href="data/downloads/collieries.csv" download>collieries.csv</a> — each colliery with its location and dates</li>
+        <li><a href="data/downloads/colliery_years.csv" download>colliery_years.csv</a> — tons, days worked and employees by colliery and year, with the report cited</li>
+        <li><a href="data/downloads/companies.csv" download>companies.csv</a> — operating companies and the collieries they ran</li>
+        <li><a href="data/downloads/company_facts.csv" download>company_facts.csv</a> — every cited company fact</li>
+        <li><a href="data/downloads/deaths.csv" download>deaths.csv</a> — the memorial records</li>
+        <li><a href="data/downloads/photos.csv" download>photos.csv</a> — photo captions, credits and licenses</li>
+        <li><a href="data/downloads/sources.csv" download>sources.csv</a> — every source cited</li>
+        <li><a href="data/downloads/places_all.csv" download>places_all.csv</a> — every place, including GNIS villages and locales</li>
+        <li><a href="data/places.geojson" download>places.geojson</a> — every place as map points, with all properties</li>
+        <li><a href="db/collieries.sqlite" download>collieries.sqlite</a> — the whole SQLite database</li>
+      </ul>
+    </section>
+
+    <section id="view-sources" class="view page" hidden>
+      <h1>Sources</h1>
+      <p class="intro">Every source the database cites, with what cites it.</p>
+      <div class="filters">
+        <label>Search <input id="source-filter" class="search" type="search" placeholder="Title or address…" autocomplete="off"></label>
+        <label>Type <select id="source-type"><option value="">Any</option></select></label>
+      </div>
+      <p id="source-count" class="muted small"></p>
+      <ul id="source-list" class="plain-list sources"></ul>
+    </section>
+
+    <!-- ============================================================ about -->
+    <section id="view-about" class="view page" hidden>
+      <h1>About</h1>
+      <p class="intro">A database of what has been gathered about Pennsylvania's anthracite collieries: the places, what they were called, the railroads that served them, photos, and the people who died there.</p>
+      <p id="about-totals"></p>
+      <h2>Rules</h2>
+      <ul>
+        <li>Every place, photo, railroad and death record cites a source.</li>
+        <li>Nothing is guessed. A blank means the record doesn't say. Estimated years are marked as estimates.</li>
+        <li>Colliery pins were placed on georeferenced mine maps and old topographic maps, not checked on the ground, so they are marked <em>approximate</em>.</li>
+      </ul>
+      <h2>Where the data comes from</h2>
+      <ul>
+        <li><strong>Collieries, photos and the memorial</strong> come from the <a href="https://theman42069.github.io/anthracite-collieries/" target="_blank" rel="noopener">Anthracite Collieries of Pennsylvania</a> map.</li>
+        <li><strong>Coal companies</strong> are the operators named in the colliery records. Facts about them are one per row, each citing either a web source (Wikipedia for the Reading, Lehigh Valley and Hanna companies; the Pennsylvania State Archives' guide to the Susquehanna Coal Company records; and the county histories of Bell 1891, Munsell 1881, Battle 1887 and Schalck &amp; Henning 1907, the yearly state mine inspectors' and Department of Mines reports, 1870&ndash;1969, Daddow &amp; Bannan's <i>Coal, Iron, and Oil</i> (1866), Boyd's Pottsville directories, the 1893 Schuylkill County cyclopedia, and trade journals and newspapers found through archive.org's full-text search) or the colliery record that states it. Tonnages come only from clearly labelled tables. The 1931&ndash;45 reports were scanned upside down, so their figures were read from the page images. Firms with no facts are mostly partnerships of the 1850s and 1860s, or names too common to match safely.</li>
+        <li><strong>Railroad companies</strong> and which colliery each served come from the Anthracite Railroads companion map's traced lines.</li>
+        <li><strong>Villages, locales, post offices and mines</strong> are from the U.S. Geological Survey's Geographic Names Information System (GNIS), 2021 file, as gathered for the Black Diamond Atlas research map. Their points are GNIS's, not checked against old maps.</li>
+      </ul>
+      <h2>Map tiles</h2>
+      <p>Satellite imagery: Esri, Maxar, Earthstar Geographics. Street map: © OpenStreetMap contributors.</p>
+      <h2>Using the data</h2>
+      <p>The database is a single SQLite file, <code>db/collieries.sqlite</code>. The site reads <code>data/places.geojson</code> and <code>data/records.json</code>, which <code>python db/export_geojson.py</code> writes from it.</p>
+    </section>
+  </main>
+
+  <dialog id="lightbox" class="lightbox">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <img id="lightbox-img" alt="">
+    <div id="lightbox-text" class="lightbox-text"></div>
+  </dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

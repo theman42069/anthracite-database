@@ -1,0 +1,1247 @@
+{
+ "about": "Company facts from the yearly Pennsylvania state mine reports (inspectors of mines, 1870-1902; Department of Mines, 1903-1969), archive.org OCR text read 2026-11-25. Kept only where the report names the firm at the same colliery as the colliery record, or the firm's name is unmistakable. Tonnages are taken only from clearly labelled tables. 'Per the report' marks where a report disagrees with the colliery record.",
+ "sources": {
+  "pa-mines-1870": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1870",
+   "url": "https://archive.org/details/reportsofinspect1870penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1871": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1871",
+   "url": "https://archive.org/details/reportsofinspect1871penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1872": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1872",
+   "url": "https://archive.org/details/reportsofinspect1872penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1873": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1873",
+   "url": "https://archive.org/details/reportsofinspect1873penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1874": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1874",
+   "url": "https://archive.org/details/reportsofinspect1874penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1875": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1875",
+   "url": "https://archive.org/details/reportsofinspect1875penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1876": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1876",
+   "url": "https://archive.org/details/reportsofinspect1876penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1878": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1878",
+   "url": "https://archive.org/details/reportsofinspect1878penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1880": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1880",
+   "url": "https://archive.org/details/reportsofinspect1880penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1888": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1888",
+   "url": "https://archive.org/details/reportsofinspect1888penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1889": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1889",
+   "url": "https://archive.org/details/reportsofinspect1889penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1890": {
+   "citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1890",
+   "url": "https://archive.org/details/reportsofinspect1890penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1898": {
+   "citation": "Report of the Bureau of Mines of the Department of Internal Affairs of Pennsylvania, 1898",
+   "url": "https://archive.org/details/reportofbureauof1898penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1900": {
+   "citation": "Report of the Bureau of Mines of the Department of Internal Affairs of Pennsylvania, 1900",
+   "url": "https://archive.org/details/reportofbureauof1900penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1902": {
+   "citation": "Report of the Bureau of Mines of the Department of Internal Affairs of Pennsylvania, 1902",
+   "url": "https://archive.org/details/reportofbureauof1902penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1899": {
+   "citation": "Report of the Bureau of Mines of the Department of Internal Affairs of Pennsylvania, 1899",
+   "url": "https://archive.org/details/reportofbureauof1899penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1907": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1907",
+   "url": "https://archive.org/details/reportofdepartme190701penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1908": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1908",
+   "url": "https://archive.org/details/reportofdepartme190801penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1909": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1909",
+   "url": "https://archive.org/details/reportofdepartme190901penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1912": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1912",
+   "url": "https://archive.org/details/reportofdepartme191201penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1913": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1913",
+   "url": "https://archive.org/details/reportofdepartme191301penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1914": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1914",
+   "url": "https://archive.org/details/reportofdepartme191401penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1918": {
+   "citation": "Report of the Department of Mines of Pennsylvania, Part I: Anthracite, 1918",
+   "url": "https://archive.org/details/reportofdepartme191801penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1921": {
+   "citation": "Report of the Department of Mines of Pennsylvania: Anthracite Region 1921-1922",
+   "url": "https://archive.org/details/minesdepart25penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1931-45": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division, Annual Reports 1931-1945 (reprinted 1960)",
+   "url": "https://archive.org/details/paanthdvrpts193145_images",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "usgs-mr-1889": {
+   "citation": "David T. Day, Mineral Resources of the United States, 1889 and 1890 (U.S. Geological Survey, 1892)",
+   "url": "https://archive.org/details/mineralresources89dayd",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "daddow-1866": {
+   "citation": "S. H. Daddow and Benjamin Bannan, Coal, Iron, and Oil; or, The Practical American Miner (Pottsville, 1866): appendix of collieries and 1865 trade statistics",
+   "url": "https://archive.org/details/coalironandoilo00daddgoog",
+   "type": "book",
+   "accessed": "2026-11-25"
+  },
+  "boyd-1869": {
+   "citation": "Boyd's Directory of Pottsville, with a Business Directory of the Principal Places in Schuylkill County, 1869-1870",
+   "url": "https://archive.org/details/boydsdirectoryof0000whar",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "boyd-1871": {
+   "citation": "Boyd's Directory of Pottsville, with a Business Directory of the Principal Places in Schuylkill County, 1871-1872",
+   "url": "https://archive.org/details/boydsdirectoryof1871whar",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "cyclopedia-1893": {
+   "citation": "Biographical and Portrait Cyclopedia of Schuylkill County, Pennsylvania (1893)",
+   "url": "https://archive.org/details/cu31924028854598",
+   "type": "book",
+   "accessed": "2026-11-25"
+  },
+  "emj-1870-02-08": {
+   "citation": "The Engineering and Mining Journal, 8 February 1870: coal sent over the Shamokin Division railroad by each operator in 1869",
+   "url": "https://archive.org/details/sim_engineering-and-mining-journal_1870-02-08_9_6",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "emj-1884-02-16": {
+   "citation": "The Engineering and Mining Journal, 16 February 1884",
+   "url": "https://archive.org/details/sim_engineering-and-mining-journal_1884-02-16_37_7",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "nyt-1887-02-11": {
+   "citation": "The New York Times, 11 February 1887",
+   "url": "https://archive.org/details/sim_new-york-times_1887-02-11_37_11373",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "emj-1901-02-09": {
+   "citation": "The Engineering and Mining Journal, 9 February 1901",
+   "url": "https://archive.org/details/sim_engineering-and-mining-journal_1901-02-09_71_6",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "usv-lvrr-record": {
+   "citation": "Transcript of record, United States v. Lehigh Valley Railroad Co. (U.S. Supreme Court, 254 U.S. 255, 1920): testimony of John M. Humphrey",
+   "url": "https://archive.org/details/micro_IA40386004_0366",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "coal-age-1933-06": {
+   "citation": "Coal Age, vol. 38 no. 6 (June 1933): Safety Work at Madeira, Hill & Co. Collieries",
+   "url": "https://archive.org/details/sim_coal-age_1933-06_38_6",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "usbm-ic-6831": {
+   "citation": "U.S. Bureau of Mines, Information Circular 6831: Joseph A. Holmes Safety Association awards (1935)",
+   "url": "https://archive.org/details/pub_usgov-bmines-information-circular_6831",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "coal-prep-1950": {
+   "citation": "Coal Preparation (AIME, 1950), breaker descriptions",
+   "url": "https://archive.org/details/coalpreparation0000davi",
+   "type": "book",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1946": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1946",
+   "url": "https://archive.org/details/anthracite47penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1947": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1947",
+   "url": "https://archive.org/details/anthracite48penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1950": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1950",
+   "url": "https://archive.org/details/anthracite51penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1952": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1952",
+   "url": "https://archive.org/details/anthra53penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1953": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1953",
+   "url": "https://archive.org/details/anthracite54penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1954": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1954",
+   "url": "https://archive.org/details/anthracite55penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1955": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1955",
+   "url": "https://archive.org/details/anthracite56penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1958": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1958",
+   "url": "https://archive.org/details/anthracite59penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1959": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1959",
+   "url": "https://archive.org/details/anthracite60penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1963": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1963",
+   "url": "https://archive.org/details/anthracite64penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1964": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1964",
+   "url": "https://archive.org/details/anthracite65penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  },
+  "pa-mines-1969": {
+   "citation": "Pennsylvania Department of Mines and Mineral Industries, Anthracite Division Annual Report 1969",
+   "url": "https://archive.org/details/anthracite70penn",
+   "type": "other",
+   "accessed": "2026-11-25"
+  }
+ },
+ "companies": {
+  "a-l-mumper-and-company": {
+   "facts": [
+    {
+     "label": "1873",
+     "value": "Mumper & Co. were operating the Bear Ridge colliery, north of the foot of the Mahanoy Planes on the Gilbert & Sheafer estate: a double-track slope 240 yards deep on the south dip of the E seam, coal hoisted on cages",
+     "source": "pa-mines-1873"
+    }
+   ]
+  },
+  "bartholomew-and-company": {
+   "facts": [
+    {
+     "label": "1871",
+     "value": "J. Bartholomew Jr. was operating the Locust Spring colliery near Locust Gap, on the Locust Summit company's estate: a drift opening lately put in operation",
+     "source": "pa-mines-1871"
+    }
+   ]
+  },
+  "buck-ridge-coal-mining-company": {
+   "facts": [
+    {
+     "label": "1912",
+     "value": "At Buck Ridge colliery drove a tunnel in No. 1 slope from the No. 8 vein to the Buck Mountain vein, 696 feet, and another of 313 feet in No. 2 slope",
+     "source": "pa-mines-1912"
+    }
+   ]
+  },
+  "buckley-moody-and-company": {
+   "facts": [
+    {
+     "label": "1870",
+     "value": "Buckley & Moody's Preston No. 3 colliery, near Girardville on the Preston Coal and Improvement Company's estate: a new slope, then 50 yards deep, on the north dip of the E vein (per the 1870 report, later than the dates in the colliery record)",
+     "source": "pa-mines-1870"
+    }
+   ]
+  },
+  "c-q-and-w-coal-company": {
+   "facts": [
+    {
+     "label": "Listed operator",
+     "value": "C. Q. & W. Coal Co., Frackville; general manager John Waslesky (1946), Andrew Quiles (1948 and 1949)",
+     "source": "pa-mines-1946"
+    }
+   ]
+  },
+  "centralia-mining-company": {
+   "facts": [
+    {
+     "label": "1946",
+     "value": "Listed operator at Centralia; general manager John B. Rich",
+     "source": "pa-mines-1946"
+    },
+    {
+     "label": "1947",
+     "value": "Strip mining: 91,756 tons in 194 days, 41 employees",
+     "source": "pa-mines-1947"
+    },
+    {
+     "label": "1955",
+     "value": "Listed with a breaker and a culm bank; general manager Gordon E. Smith of Gilberton",
+     "source": "pa-mines-1955"
+    }
+   ]
+  },
+  "coates-coal-company": {
+   "facts": [
+    {
+     "label": "1955",
+     "value": "Listed with a breaker, deep mines, a strip mine and a culm bank; general manager George Maffei of Centralia",
+     "source": "pa-mines-1955"
+    },
+    {
+     "label": "1959",
+     "value": "Centralia strip, Columbia County: 15,533 tons, 17 employees",
+     "source": "pa-mines-1959"
+    }
+   ]
+  },
+  "colonial-collieries-company": {
+   "facts": [
+    {
+     "label": "1908",
+     "value": "Produced 114,503 tons in its inspection district (Northumberland County)",
+     "source": "pa-mines-1908"
+    },
+    {
+     "label": "1909",
+     "value": "Operated the Natalie colliery, Natalie Nos. 1, 2 and 3",
+     "source": "pa-mines-1909"
+    }
+   ]
+  },
+  "dodson-coal-company": {
+   "facts": [
+    {
+     "label": "Morea colliery",
+     "value": "Named as operator of the Morea colliery in the state reports from 1902 to 1917",
+     "source": "pa-mines-1902"
+    },
+    {
+     "label": "1902",
+     "value": "At Morea a tunnel was driven on the east side of the slope at breast No. 108 from the bottom split of the Main vein to the top split, 50 feet",
+     "source": "pa-mines-1902"
+    }
+   ]
+  },
+  "east-bear-ridge-company": {
+   "facts": [
+    {
+     "label": "Name in reports",
+     "value": "East Bear Ridge Colliery Company, operating the East Bear Ridge colliery (1916-1918 reports)",
+     "source": "pa-mines-1918"
+    }
+   ]
+  },
+  "edward-patterson-llewellyn-and-company": {
+   "facts": [
+    {
+     "label": "1875",
+     "value": "Edward Patterson & Llewellyn were operating the Big Mountain colliery on P&R Coal & Iron Co. lands: six drifts working, with a 20-horsepower fan",
+     "source": "pa-mines-1875",
+     "company": "philadelphia-and-reading-coal-and-iron-company"
+    }
+   ]
+  },
+  "enterprise-coal-company": {
+   "facts": [
+    {
+     "label": "1908",
+     "value": "Produced 200,916 tons in its inspection district (Northumberland County)",
+     "source": "pa-mines-1908"
+    },
+    {
+     "label": "1909",
+     "value": "Was working an Enterprise No. 3 slope",
+     "source": "pa-mines-1909"
+    }
+   ]
+  },
+  "g-m-provost": {
+   "facts": [
+    {
+     "label": "1875",
+     "value": "Dr. Provost was operating the Centralia colliery on Locust Mountain Coal and Iron Company lands: a slope and a tunnel; the slope workings were flooded during the year",
+     "source": "pa-mines-1875"
+    },
+    {
+     "label": "1876",
+     "value": "Extensive inside repairs on the Mammoth vein, a new dry slope on the Skidmore vein, and a newly built breaker with a capacity of 1,000 tons",
+     "source": "pa-mines-1876"
+    }
+   ]
+  },
+  "george-m-potts-and-company": {
+   "facts": [
+    {
+     "label": "1871",
+     "value": "George H. Potts & Co. were operating the Locust Dale colliery, on the Locust Dale Coal Company's estate, then 18 years in operation (the report prints the initial as H.)",
+     "source": "pa-mines-1871",
+     "company": "locust-dale-coal-company"
+    }
+   ]
+  },
+  "locust-dale-coal-company": {
+   "facts": [
+    {
+     "label": "Landowner",
+     "value": "Owned the estate on which the Locust Dale colliery was worked (1870 and 1871 reports)",
+     "source": "pa-mines-1871"
+    },
+    {
+     "label": "Mariam colliery",
+     "value": "Also operated the Mariam colliery west of Locust Dale: a slope 133 yards deep on the Mammoth vein, three years in operation in 1870",
+     "source": "pa-mines-1870"
+    },
+    {
+     "label": "Agent",
+     "value": "S. C. Harris, agent at the Mariam colliery in 1871",
+     "source": "pa-mines-1871"
+    }
+   ]
+  },
+  "girard-mammoth-coal-company": {
+   "facts": [
+    {
+     "label": "1907",
+     "value": "Produced 136,605 tons in its inspection district; the company is listed again in the reports through 1919, later than the dates in the colliery record",
+     "source": "pa-mines-1907"
+    }
+   ]
+  },
+  "gorrell-and-norton": {
+   "facts": [
+    {
+     "label": "1873",
+     "value": "Operating the Hazle Dell colliery at Centralia, on the Locust Mountain Coal and Iron Company's estate: a double-track slope two lifts below water level on the E seam",
+     "source": "pa-mines-1873",
+     "company": "robert-gorrell"
+    }
+   ]
+  },
+  "robert-gorrell": {
+   "facts": [
+    {
+     "label": "1871",
+     "value": "Robert Gorrell & Co. were operating the Continental colliery: a double-track slope 175 yards deep on the E vein, the coal 25 feet thick",
+     "source": "pa-mines-1871"
+    },
+    {
+     "label": "1873",
+     "value": "The Continental slope was 219 yards deep in two lifts, in 22 feet of white-ash coal, on the Locust Mountain Coal and Iron Company's estate one mile east of Centralia",
+     "source": "pa-mines-1873"
+    }
+   ]
+  },
+  "greenough-red-ash-coal-company": {
+   "facts": [
+    {
+     "label": "New colliery",
+     "value": "Reported as a new colliery in 1900: a shaft sunk 220 feet to the Buck Mountain (No. 4) vein, a tunnel to the Skidmore (No. 6) vein, and a breaker of 400 tons a day",
+     "source": "pa-mines-1900"
+    },
+    {
+     "label": "1908",
+     "value": "Produced 208,361 tons in its inspection district (Northumberland County)",
+     "source": "pa-mines-1908"
+    }
+   ]
+  },
+  "harleigh-brookwood-coal-company": {
+   "facts": [
+    {
+     "label": "Collieries",
+     "value": "Listed with the Stanton colliery in 1911 and 1912, Stanton and Lawrence in 1914 and 1916, and Lawrence alone in 1917 and 1918",
+     "source": "pa-mines-1914"
+    }
+   ]
+  },
+  "hazle-brook-coal-company": {
+   "facts": [
+    {
+     "label": "1946",
+     "value": "Strip mining at Continental (35,097 tons) and Midvalley (11,876 tons)",
+     "source": "pa-mines-1946"
+    },
+    {
+     "label": "1953",
+     "value": "Strip mining at Continental (55,211 tons) and Midvalley (36,730 tons)",
+     "source": "pa-mines-1953"
+    }
+   ]
+  },
+  "j-langdon-fulton-and-company": {
+   "facts": [
+    {
+     "label": "1876",
+     "value": "Langdon & Fulton were sinking a new shaft at the Henry Clay colliery to work a third lift under the old slope workings",
+     "source": "pa-mines-1876"
+    }
+   ]
+  },
+  "j-t-audenried": {
+   "facts": [
+    {
+     "label": "1878",
+     "value": "Put up a sixteen-foot fan at the Continental colliery near Centralia. The inspector had found the mine in a deplorable condition, with men suffering from the gas and smoke of a locomotive used underground",
+     "source": "pa-mines-1878"
+    }
+   ]
+  },
+  "john-and-frank-donaldson": {
+   "facts": [
+    {
+     "label": "1873",
+     "value": "Operating the Girard Mammoth colliery at Raven Run, Girard Manor, on the Cuyler estate: a tunnel and a slope 120 yards deep on the south dip of the D seam (per the 1873 report, later than the dates in the colliery record)",
+     "source": "pa-mines-1873"
+    }
+   ]
+  },
+  "kerris-and-helfrick-inc": {
+   "facts": [
+    {
+     "label": "1964",
+     "value": "Strip mines in Columbia County: 70,918 tons, 23 employees",
+     "source": "pa-mines-1964"
+    },
+    {
+     "label": "1969",
+     "value": "Still listed as a strip-mine operator",
+     "source": "pa-mines-1969"
+    }
+   ]
+  },
+  "lawrence-and-brown": {
+   "facts": [
+    {
+     "label": "Stanton lease",
+     "value": "Leased the last lift of coal in the Stanton colliery basin in October 1889 and drove a 75-yard tunnel across the basin to reach it",
+     "source": "pa-mines-1890",
+     "company": "lawrence-brown-and-company"
+    }
+   ]
+  },
+  "lawrence-brown-and-company": {
+   "facts": [
+    {
+     "label": "1889",
+     "value": "The coal left at the old Stanton colliery was annexed to the Lawrence lease, operated by Lawrence & Brown",
+     "source": "pa-mines-1889",
+     "company": "lawrence-and-brown"
+    }
+   ]
+  },
+  "lehigh-valley-anthracite-company": {
+   "facts": [
+    {
+     "label": "1964",
+     "value": "Lehigh Valley Anthracite, Inc.: strip mines in Columbia County produced 431,934 tons with 208 employees; it also stripped in Luzerne and Carbon counties",
+     "source": "pa-mines-1964"
+    }
+   ]
+  },
+  "lentz-and-bowman": {
+   "facts": [
+    {
+     "label": "1876",
+     "value": "At the Copley colliery a new shaft, begun in 1875, was completed 230 feet deep to the Buck Mountain vein near the centre of the basin",
+     "source": "pa-mines-1876"
+    }
+   ]
+  },
+  "lentz-lilly-and-company": {
+   "facts": [
+    {
+     "label": "1888",
+     "value": "Counted as one of the district's large companies: its collieries produced 107,666 tons per life lost",
+     "source": "pa-mines-1888"
+    }
+   ]
+  },
+  "lewis-a-reilly-and-company": {
+   "facts": [
+    {
+     "label": "1890",
+     "value": "A large body of water was tapped, successfully, at its Centralia colliery",
+     "source": "pa-mines-1890"
+    }
+   ]
+  },
+  "reilly-lilley-and-lentz": {
+   "facts": [
+    {
+     "label": "1880",
+     "value": "Operating the Logan and Centralia collieries",
+     "source": "pa-mines-1880"
+    }
+   ]
+  },
+  "locust-mountain-coal-company": {
+   "facts": [
+    {
+     "label": "1913",
+     "value": "At the Weston colliery strippings added three 70-C and three 18-B Bucyrus steam shovels and eleven 20-ton locomotives",
+     "source": "pa-mines-1913"
+    },
+    {
+     "label": "1918",
+     "value": "Inside Weston, installed electric hoists and scrapers and drove a 450-foot tunnel (No. 3)",
+     "source": "pa-mines-1918"
+    },
+    {
+     "label": "1933",
+     "value": "Last listed at Weston: 69,931 tons, 77 days, 429 employees (printed page 77)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "mid-valley-coal-company": {
+   "facts": [
+    {
+     "label": "1918",
+     "value": "At No. 1 mine, Midvalley colliery, completed tunnels from the West North Dip Skidmore gangway to the Buck Mountain and No. 8 veins",
+     "source": "pa-mines-1918"
+    },
+    {
+     "label": "1889",
+     "value": "Began building a new colliery about 1.5 miles north of Mount Carmel: a slope on the Primrose vein and a water-level tunnel to the Mammoth vein",
+     "source": "pa-mines-1889"
+    },
+    {
+     "label": "1890",
+     "value": "Its new breaker was completed and working from January 1891",
+     "source": "pa-mines-1890"
+    }
+   ]
+  },
+  "middle-lehigh-coal-company": {
+   "facts": [
+    {
+     "label": "Landowner",
+     "value": "In 1874 the New Boston colliery, worked by Walter, White & Cox, was on the Middle Lehigh Coal Company's lands on Broad Mountain",
+     "source": "pa-mines-1874"
+    }
+   ]
+  },
+  "mill-creek-coal-company": {
+   "facts": [
+    {
+     "label": "1897",
+     "value": "Adopted compressed-air locomotives at its Buck Mountain colliery, New Boston, because of the long gangway hauls",
+     "source": "pa-mines-1898"
+    },
+    {
+     "label": "1918",
+     "value": "Morea colliery was completely electrified; the boiler plant, steam hoists and pumps were abandoned",
+     "source": "pa-mines-1918"
+    }
+   ]
+  },
+  "morea-mining-company": {
+   "facts": [
+    {
+     "label": "1950",
+     "value": "Strip mining: 123,615 tons in 187 days, 82 employees",
+     "source": "pa-mines-1950"
+    },
+    {
+     "label": "1963",
+     "value": "Morea Mining Co., Inc., Schuylkill County strip: 9,419 tons, 36 employees",
+     "source": "pa-mines-1963"
+    }
+   ]
+  },
+  "morea-new-boston-breaker-corporation": {
+   "facts": [
+    {
+     "label": "Stripping",
+     "value": "1946: 7,402 tons, 12 employees; 1947: 7,834 tons, 11 employees; 1948: 9,218 tons, 5 employees",
+     "source": "pa-mines-1947"
+    },
+    {
+     "label": "1940",
+     "value": "Morea, New Boston slope, a strip, contractors and a bank: 236,658 tons (printed page 287)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "new-boston-coal-company": {
+   "facts": [
+    {
+     "label": "1871",
+     "value": "Operating the New Boston colliery on its own estate two miles south of Mahanoy City, then 8 years in operation: two double-track slopes 110 yards deep on the D vein",
+     "source": "pa-mines-1871"
+    }
+   ]
+  },
+  "northumberland-mining-company": {
+   "facts": [
+    {
+     "label": "1928",
+     "value": "Operating the Enterprise colliery, Shamokin (from a mine official's biography)",
+     "source": "pa-mines-1952"
+    },
+    {
+     "label": "1931",
+     "value": "Enterprise colliery: 438,158 tons, 297 days, 649 employees (printed page 25)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "peca-coal-company": {
+   "facts": [
+    {
+     "label": "Primrose",
+     "value": "Listed as operator at Primrose in 1953",
+     "source": "pa-mines-1953"
+    }
+   ]
+  },
+  "shamokin-coal-company": {
+   "facts": [
+    {
+     "label": "1870",
+     "value": "Operating the Hickory Swamp colliery, 2.5 miles east of Shamokin on the Northern Central Railway's estate: a tunnel, two drifts and a slope on the Mammoth twin veins",
+     "source": "pa-mines-1870"
+    }
+   ]
+  },
+  "stevens-coal-company": {
+   "facts": [
+    {
+     "label": "Listed operator",
+     "value": "General manager George H. Jones (1947, 1948)",
+     "source": "pa-mines-1947"
+    },
+    {
+     "label": "1954",
+     "value": "General manager Harry G. Clews of Trevorton",
+     "source": "pa-mines-1954"
+    },
+    {
+     "label": "1932",
+     "value": "Cameron colliery (158,667 tons) and Trout Run washery (436,994 tons), 618 employees in all (printed page 51)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "w-r-mcturke-and-company": {
+   "facts": [
+    {
+     "label": "Name in reports",
+     "value": "W. R. McTurk Coal Company: the Girard colliery in 1906, and a combined Girard-Bear Ridge colliery in 1907 and 1908",
+     "source": "pa-mines-1907"
+    },
+    {
+     "label": "1907",
+     "value": "Produced 75,061 tons in its inspection district",
+     "source": "pa-mines-1907"
+    }
+   ]
+  },
+  "sanchez-coal-company": {
+   "facts": [
+    {
+     "label": "Name in reports",
+     "value": "Sanchez Construction Co., working the Continental strip in Columbia County",
+     "source": "pa-mines-1958"
+    },
+    {
+     "label": "1958",
+     "value": "Continental strip: 80,454 tons in 265 days, 44 employees",
+     "source": "pa-mines-1958"
+    }
+   ]
+  },
+  "thomas-baumgardner-and-company": {
+   "facts": [
+    {
+     "label": "1873",
+     "value": "Baumgardner & Co. were operating the Reliance colliery near Mount Carmel, on P&R Coal & Iron Co. estates, then six years in operation: a drift and a double-track slope 250 yards deep on the north dip of the E seam",
+     "source": "pa-mines-1873",
+     "company": "philadelphia-and-reading-coal-and-iron-company"
+    },
+    {
+     "label": "1878",
+     "value": "Operated by Thomas Baumgardner: two slopes, about 85 and 321 yards deep, on the north dip of the E (Mammoth) vein",
+     "source": "pa-mines-1878"
+    }
+   ]
+  },
+  "wiggan-and-treibels": {
+   "facts": [
+    {
+     "label": "1872",
+     "value": "The inspector's table lists the Bear Run colliery at Gilberton, on P&R Coal & Iron Co. land, worked by Wiggan & Trebles, with 74,430 tons",
+     "source": "pa-mines-1872"
+    },
+    {
+     "label": "1865",
+     "value": "Wiggan & Treibles are listed with one colliery in the Mahanoy region's coal trade for 1865",
+     "source": "daddow-1866"
+    },
+    {
+     "label": "Partners",
+     "value": "George F. Wiggan and Charles H. R. Triebels, 'miners and shippers of coal', Centre Street, Minersville (1869-70 directory)",
+     "source": "boyd-1869"
+    }
+   ]
+  },
+  "huntzinger-and-seitzinger": {
+   "facts": [
+    {
+     "label": "1871",
+     "value": "The Colorado colliery, in the Shenandoah valley west of the William Penn colliery, was given as worked by Hon. H. L. Cake & Huntzinger, with the Philadelphia Coal Company as reputed operators",
+     "source": "pa-mines-1871",
+     "company": "philadelphia-coal-company"
+    },
+    {
+     "label": "1865",
+     "value": "Geo. W. Huntzinger & Co.'s Colorado colliery, on the Girard Estate in the Shenandoah Valley below Shenandoah City, on the Mammoth vein; a J. Seitzinger & Co. is listed with one Mahanoy colliery the same year",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "girardville-mining-company": {
+   "facts": [
+    {
+     "label": "1921-22",
+     "value": "Listed as an anthracite operator, its general superintendent's address Hazleton",
+     "source": "pa-mines-1921"
+    }
+   ]
+  },
+  "lawrence-coal-company": {
+   "facts": [
+    {
+     "label": "Reports",
+     "value": "Listed among the district's operating companies in the reports for 1899 to 1904",
+     "source": "pa-mines-1899"
+    }
+   ]
+  },
+  "jeremiah-taylor-lindsey-and-company": {
+   "facts": [
+    {
+     "label": "1873",
+     "value": "Taylor & Lindsey were operating the Big Mine Run colliery, one mile east of Ashland on the Locust Mountain Coal and Iron Company's estate: four water-level drifts",
+     "source": "pa-mines-1873"
+    }
+   ]
+  },
+  "richard-phillips-and-company": {
+   "facts": [
+    {
+     "label": "1875",
+     "value": "Operating the Hartford colliery near Mahanoy City on P&R Coal & Iron Co. lands: a tunnel opening the Skidmore (D) vein, seventeen breasts working",
+     "source": "pa-mines-1875",
+     "company": "philadelphia-and-reading-coal-and-iron-company"
+    }
+   ]
+  },
+  "rommel-hill-and-harris": {
+   "facts": [
+    {
+     "label": "1870",
+     "value": "Listed in the inspector's 1870 operator table, alongside Hill & Harris",
+     "source": "pa-mines-1870"
+    }
+   ]
+  },
+  "graber-kembel-and-company": {
+   "facts": [
+    {
+     "label": "1870",
+     "value": "Listed in the inspector's 1870 operator table as Graber & Kemble; an 1871 table places Graber & Kemble at Locust Gap, Northumberland County",
+     "source": "pa-mines-1870"
+    }
+   ]
+  },
+  "junior-coal-company": {
+   "facts": [
+    {
+     "label": "1931",
+     "value": "Buck Ridge colliery, Northumberland County: 822 tons, 41 days worked, 102 employees (printed page 25)",
+     "source": "pa-mines-1931-45"
+    },
+    {
+     "label": "1932",
+     "value": "Buck Ridge: 396 tons, 10 days worked, 28 employees (printed page 51)",
+     "source": "pa-mines-1931-45"
+    },
+    {
+     "label": "1935",
+     "value": "Listed with '10 small mines' in Northumberland County (printed page 134)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "shenandoah-coal-company": {
+   "facts": [
+    {
+     "label": "1933",
+     "value": "Shenandoah Coal Co., Inc. is listed with a colliery named Locust Mountain, Schuylkill County: 8,526 tons, almost all shipped by truck, 134 days, 43 employees (printed page 77)",
+     "source": "pa-mines-1931-45"
+    },
+    {
+     "label": "1935",
+     "value": "Locust Mountain: 23,045 tons, 152 days, 57 employees (printed page 132)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "centralia-collieries-company": {
+   "facts": [
+    {
+     "label": "1935",
+     "value": "Listed as Centralia Colliery Co.: Centralia, 57,540 tons (12,568 of it strip coal), 49 days, 336 employees (printed page 132)",
+     "source": "pa-mines-1931-45"
+    },
+    {
+     "label": "1937",
+     "value": "Centralia Collieries Co., Inc.: 440,904 tons, 258 days, 520 employees (printed page 188)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "morea-coal-company": {
+   "facts": [
+    {
+     "label": "1937",
+     "value": "Took over the Morea and Middle Lehigh collieries, 'formerly operated by Mill Creek Coal Company': 53,638 tons that year (printed page 184)",
+     "source": "pa-mines-1931-45",
+     "company": "mill-creek-coal-company"
+    },
+    {
+     "label": "1940",
+     "value": "Morea, New Boston slope, a strip and a bank: 67,724 tons, 358 employees (printed page 287)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "lykens-coal-company": {
+   "facts": [
+    {
+     "label": "1940",
+     "value": "Listed in the same district as Morea and New Boston with a 'Lykens Slope', Schuylkill County: 168 days, 13 employees, no production shown (printed page 287)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "mahanoy-coal-mining-company": {
+   "facts": [
+    {
+     "label": "1944",
+     "value": "Centralia colliery, Columbia County: 133,631 tons, 285 days, 81 employees (printed page 449)",
+     "source": "pa-mines-1931-45"
+    }
+   ]
+  },
+  "righter-leisenring-and-company": {
+   "facts": [
+    {
+     "label": "1890",
+     "value": "'The Midvalley colliery of Messrs. Righter, Leisenring & Co. will begin shipments early in 1891'",
+     "source": "usgs-mr-1889"
+    }
+   ]
+  },
+  "agard-moodie-and-company": {
+   "facts": [
+    {
+     "label": "Partners",
+     "value": "W. Y. Agard, W. J. Moodie, J. P. Bush and B. L. Eshleman; coal operators, 193 Centre Street, Ashland (1871-72 directory)",
+     "source": "boyd-1871"
+    }
+   ]
+  },
+  "cornelius-garretson": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "C. Garretson's Girard colliery, below the Mahanoy planes, on the Mammoth and lower veins: 31,784 tons",
+     "source": "daddow-1866"
+    },
+    {
+     "label": "Middle Creek",
+     "value": "He had earlier worked the Middle Creek colliery west of Swatara, by 1866 run by the Tremont Coal Company",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "gideon-bast-and-pearson-and-company": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "Bast & Pearson are listed with one colliery in the Mahanoy region's coal trade for 1865",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "girard-mutual-coal-company": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "Listed with one colliery in the Mahanoy region's coal trade for 1865",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "henry-cake-and-guise": {
+   "facts": [
+    {
+     "label": "St. Nicholas",
+     "value": "St. Nicholas was settled in 1861, 'at which date Cake & Guise commenced mining operations here'",
+     "source": "cyclopedia-1893"
+    }
+   ]
+  },
+  "joseph-m-freck": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "J. M. Freck & Co.'s Centralia colliery, on Locust Mountain Coal and Iron Company lands, on the Mammoth and other veins: 68,438 tons",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "james-and-edward-silliman": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "J. & E. Silliman are listed with one colliery in the Mahanoy region's coal trade for 1865",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "stephen-bittenbender-son-and-company": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "S. Bittenbender & Co.'s Burnside colliery near Shamokin, on Big Mountain Improvement Company lands, above water level on the Mammoth and Primrose veins, 60-horsepower engine: about 29,200 tons (the scan's figures are unclear)",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "c-f-norton-and-thomas-baumgardner": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "C. F. Norton & Co.'s Enterprise colliery near Locust Gap, on Fulton Improvement Company land, above water level on the Mammoth vein, capacity 30,000 tons a year: 11,372 tons",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "hartford-coal-association": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "Listed as the Hartford Associated Coal Co., with one colliery in the Mahanoy region's coal trade for 1865",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "mcneal-coal-company": {
+   "facts": [
+    {
+     "label": "1865",
+     "value": "Listed as the McNeal Coal & Iron Co. with four collieries in the 1865 coal trade; its mines were in the North Mahanoy basin, where the Primrose vein was 16 feet thick",
+     "source": "daddow-1866"
+    }
+   ]
+  },
+  "garretson-and-beaty": {
+   "facts": [
+    {
+     "label": "1873",
+     "value": "Beatty & Garretson were operating the Girard colliery, one mile east of Girardville on the Philadelphia City tract: a double-track slope 110 yards deep on the north dip of the seven-foot vein",
+     "source": "pa-mines-1873"
+    }
+   ]
+  },
+  "natalie-anthracite-coal-company": {
+   "facts": [
+    {
+     "label": "1901",
+     "value": "The breaker at its colliery near Shamokin burned; the colliery, then leased by the Shamokin Coal Company, stood idle. Over 1,000 men and boys had been employed",
+     "source": "emj-1901-02-09",
+     "company": "shamokin-coal-company"
+    }
+   ]
+  },
+  "draper-coal-company": {
+   "facts": [
+    {
+     "label": "1883",
+     "value": "Named as operators of the Draper colliery at Gilberton when it was sampled on October 15, 1883; about two-thirds of its output came from the Mammoth bed, the rest mainly from the Primrose",
+     "source": "emj-1884-02-16"
+    },
+    {
+     "label": "1887 strike",
+     "value": "The Draper colliery, 'operated by the Draper Coal Company', resumed work under an agreement with the strike committee to pay the advance and boycott the Reading Railroad",
+     "source": "nyt-1887-02-11"
+    }
+   ]
+  },
+  "madeira-hill-and-company": {
+   "facts": [
+    {
+     "label": "Morea",
+     "value": "Operated the Mill Creek Coal Company's Morea colliery; it worked without a lost-time roof-fall accident from June 30, 1932, to April 13, 1933, producing 436,110 net tons",
+     "source": "usbm-ic-6831",
+     "company": "mill-creek-coal-company"
+    },
+    {
+     "label": "Lawrence",
+     "value": "Also operated the Harleigh Brookwood Coal Company's Lawrence colliery at Mahanoy Plane",
+     "source": "usbm-ic-6831",
+     "company": "harleigh-brookwood-coal-company"
+    },
+    {
+     "label": "1933",
+     "value": "Its anthracite operations were at Natalie, Shenandoah, Morea and Mahanoy Plane; the Colonial colliery won a Joseph A. Holmes Safety Association certificate",
+     "source": "coal-age-1933-06"
+    }
+   ]
+  },
+  "raven-run-coal-company": {
+   "facts": [
+    {
+     "label": "Girard Mammoth",
+     "value": "Named as operator of the Girard Mammoth colliery in testimony listing Western Middle field collieries ('Girard, Mammoth, that is the Raven Run Coal Company')",
+     "source": "usv-lvrr-record"
+    }
+   ]
+  },
+  "robertson-gutterman-and-company": {
+   "facts": [
+    {
+     "label": "1869",
+     "value": "Listed as lessee of the Henry Clay colliery in the 1869 Shamokin Division shipments (as Robertson, Guiterman & Co.)",
+     "source": "emj-1870-02-08"
+    }
+   ]
+  },
+  "morea-new-boston-coal-corporation": {
+   "facts": [
+    {
+     "label": "Morea breaker",
+     "value": "The Morea breaker is described as the Morea-New Boston Coal Co.'s",
+     "source": "coal-prep-1950"
+    }
+   ]
+  },
+  "mahanoy-and-boston-coal-company": {
+   "facts": [
+    {
+     "label": "1870",
+     "value": "Its colliery west of Mahanoy City, on John Gilbert's estate, had two slopes on the south dip of the E vein, the new one 110 yards deep",
+     "source": "pa-mines-1870"
+    }
+   ]
+  },
+  "j-e-rathbun-and-company": {
+   "facts": [
+    {
+     "label": "1870",
+     "value": "J. E. Rathbun's 'Trevorton colliery' in Zerbe Township, 8 miles west of Shamokin: three drifts and a slope on the No. 1 (Red Ash) vein, 11 feet thick; idle at the inspector's first visit because of a dispute between employer and men",
+     "source": "pa-mines-1870"
+    }
+   ]
+  },
+  "miller-son-and-roads": {
+   "facts": [
+    {
+     "label": "1871",
+     "value": "The 1871 report lists the Shenandoah City colliery under 'J. Oliver Rhoades, Operator' (no description given)",
+     "source": "pa-mines-1871"
+    }
+   ]
+  }
+ }
+}

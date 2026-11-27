@@ -1,0 +1,93 @@
+{
+  "about": "Facts about the companies that ran the collieries, one fact per row, each with where it comes from. 'source' is a web source (fetched 2026-11-23 with Scrapling, plain HTTP); 'from_place' means the fact is stated in that colliery's record on the collieries map and rests on that record's sources. Company ids are made from the name by tools/companies.py. Wording is paraphrased; nothing is added that the source doesn't say.",
+  "sources": {
+    "wp-reading-anthracite-company": {
+      "citation": "Wikipedia, \"Reading Anthracite Company\" (the article \"Philadelphia and Reading Coal and Iron Company\" redirects here)",
+      "url": "https://en.wikipedia.org/wiki/Reading_Anthracite_Company",
+      "accessed": "2026-11-23"
+    },
+    "wp-lehigh-valley-railroad": {
+      "citation": "Wikipedia, \"Lehigh Valley Railroad\", History section (the article \"Lehigh Valley Coal Company\" redirects here)",
+      "url": "https://en.wikipedia.org/wiki/Lehigh_Valley_Railroad",
+      "accessed": "2026-11-23"
+    },
+    "wp-m-a-hanna-company": {
+      "citation": "Wikipedia, \"M. A. Hanna Company\" (infobox and lead)",
+      "url": "https://en.wikipedia.org/wiki/M._A._Hanna_Company",
+      "accessed": "2026-11-23"
+    }
+  },
+  "companies": {
+    "philadelphia-and-reading-coal-and-iron-company": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Reading_Anthracite_Company",
+      "facts": [
+        {"label": "Organized", "value": "1871, when the Reading railroad's mining interests were brought together under this company", "source": "wp-reading-anthracite-company"},
+        {"label": "Owned by", "value": "The Philadelphia and Reading Rail Road; from 1896 under the Reading Company holding structure", "railroad": "reading", "source": "wp-reading-anthracite-company"},
+        {"label": "Coal lands", "value": "About 91,149 acres (142 square miles), as described by the U.S. Supreme Court in United States v. Reading Co. (1920)", "source": "wp-reading-anthracite-company"},
+        {"label": "Later", "value": "By the mid-1950s the parent was the Philadelphia & Reading Corporation; from January 1, 1956 the Reading Anthracite Company ran its coal business", "company": "reading-anthracite-company", "source": "wp-reading-anthracite-company"}
+      ]
+    },
+    "reading-anthracite-company": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Reading_Anthracite_Company",
+      "facts": [
+        {"label": "Headquarters", "value": "Pottsville, Pennsylvania", "source": "wp-reading-anthracite-company"},
+        {"label": "Operating subsidiary from", "value": "January 1, 1956, mining, processing and selling coal for the Philadelphia & Reading Corporation for a fee", "source": "wp-reading-anthracite-company"},
+        {"label": "Took over the coal properties", "value": "January 1, 1958, transferred from the Philadelphia & Reading Corporation, which kept more than 99 percent ownership", "source": "wp-reading-anthracite-company"},
+        {"label": "Sold", "value": "1961, to John B. Rich; family-owned since", "source": "wp-reading-anthracite-company"},
+        {"label": "Today", "value": "A privately held anthracite producer running surface mines, preparation plants and drying plants in the Southern and Western Middle fields", "source": "wp-reading-anthracite-company"},
+        {"label": "Earlier", "value": "Successor to the Philadelphia and Reading Coal and Iron Company's coal business", "company": "philadelphia-and-reading-coal-and-iron-company", "source": "wp-reading-anthracite-company"}
+      ]
+    },
+    "lehigh-valley-coal-company": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Lehigh_Valley_Railroad#LVRR_Lehigh_Valley_Coal_Company",
+      "facts": [
+        {"label": "Formed", "value": "1875, consolidating the Lehigh Valley Railroad's coal land holdings", "source": "wp-lehigh-valley-railroad"},
+        {"label": "Owned by", "value": "The Lehigh Valley Railroad, wholly, from 1875 until 1911", "railroad": "lv", "source": "wp-lehigh-valley-railroad"},
+        {"label": "Coal lands", "value": "By 1893 the railroad owned or controlled 53,000 acres of coal land", "source": "wp-lehigh-valley-railroad"},
+        {"label": "Separated from the railroad", "value": "After a 1911 U.S. Supreme Court decision; railroad shareholders received shares of the now independent coal company", "source": "wp-lehigh-valley-railroad"},
+        {"label": "Took in", "value": "The Philadelphia Coal Company, bought by the Lehigh Valley Railroad in 1873", "company": "philadelphia-coal-company", "source": "wp-lehigh-valley-railroad"}
+      ]
+    },
+    "philadelphia-coal-company": {
+      "facts": [
+        {"label": "Bought by", "value": "The Lehigh Valley Railroad in 1873, with its large leases in the Mahanoy basin", "railroad": "lv", "source": "wp-lehigh-valley-railroad"},
+        {"label": "Collieries passed to", "value": "The Lehigh Valley Coal Company: Packer No. 2 from 1874", "company": "lehigh-valley-coal-company", "from_place": "packer-no-2-colliery"},
+        {"label": "Collieries passed to", "value": "The Lehigh Valley Coal Company: Colorado Colliery after 1874", "company": "lehigh-valley-coal-company", "from_place": "colorado-colliery"}
+      ]
+    },
+    "m-a-hanna-company": {
+      "wikipedia": "https://en.wikipedia.org/wiki/M._A._Hanna_Company",
+      "facts": [
+        {"label": "Headquarters", "value": "Cleveland, Ohio", "source": "wp-m-a-hanna-company"},
+        {"label": "Industry", "value": "Iron ore processing", "source": "wp-m-a-hanna-company"},
+        {"label": "Founded", "value": "1840, Mahoning Valley (as given in the Wikipedia infobox)", "source": "wp-m-a-hanna-company"},
+        {"label": "Founders", "value": "Daniel F. Rhodes and Marcus Hanna", "source": "wp-m-a-hanna-company"},
+        {"label": "Fate", "value": "Merged with the Geon Company in August 2000 to form PolyOne Corporation", "source": "wp-m-a-hanna-company"},
+        {"label": "Anthracite subsidiary", "value": "The Susquehanna Collieries Company, 1922 to 1928", "company": "susquehanna-collieries-company", "from_place": "scott-colliery"}
+      ]
+    },
+    "susquehanna-coal-company": {
+      "facts": [
+        {"label": "Owned by", "value": "The Pennsylvania Railroad (a subsidiary)", "railroad": "prr", "from_place": "scott-colliery"},
+        {"label": "Followed by", "value": "The Susquehanna Collieries Company, from 1917", "company": "susquehanna-collieries-company", "from_place": "scott-colliery"}
+      ]
+    },
+    "susquehanna-collieries-company": {
+      "facts": [
+        {"label": "Took over from", "value": "The Susquehanna Coal Company in 1917", "company": "susquehanna-coal-company", "from_place": "scott-colliery"},
+        {"label": "Owned by", "value": "The M. A. Hanna Company, as a subsidiary, 1922 to 1928", "company": "m-a-hanna-company", "from_place": "scott-colliery"}
+      ]
+    },
+    "mineral-railroad-and-mining-company": {
+      "facts": [
+        {"label": "Owned by", "value": "The Pennsylvania Railroad (Northern Central)", "railroad": "prr", "from_place": "glen-burn-colliery"}
+      ]
+    },
+    "laurel-run-improvement-company": {
+      "facts": [
+        {"label": "Bought", "value": "1871, by F. B. Gowan of the Philadelphia and Reading Railroad (spelled as in the record)", "railroad": "reading", "from_place": "locustdale-potts-colliery"},
+        {"label": "Followed by", "value": "The Philadelphia and Reading Coal and Iron Company, which took over the Potts colliery in 1873", "company": "philadelphia-and-reading-coal-and-iron-company", "from_place": "locustdale-potts-colliery"}
+      ]
+    }
+  }
+}

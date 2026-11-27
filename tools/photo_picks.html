@@ -1,0 +1,268 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photo picks · Anthracite Colliery Database</title>
+<style>
+body{margin:0;background:#16181b;color:#ece6da;font:15px system-ui,Segoe UI,sans-serif}
+header{position:sticky;top:0;background:#1f2226;border-bottom:1px solid #363a40;padding:12px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;z-index:2}
+h1{font-size:1.2rem;margin:0} p.intro{margin:14px 20px;color:#a9a294;max-width:900px}
+button{background:#d4a24c;color:#1a1408;border:0;border-radius:6px;padding:8px 14px;font-weight:700;cursor:pointer}
+#count{color:#a9a294} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding:0 20px 40px}
+.card{display:flex;flex-direction:column;background:#1f2226;border:2px solid #363a40;border-radius:8px;overflow:hidden;cursor:pointer;position:relative}
+.card:has(input:checked){border-color:#d4a24c;box-shadow:0 0 0 2px #d4a24c55}
+.card input{position:absolute;top:10px;left:10px;width:22px;height:22px;accent-color:#d4a24c;z-index:1}
+.img{height:180px;background:#2a2d31;display:flex;align-items:center;justify-content:center;color:#a9a294}
+.img img{max-width:100%;max-height:180px;object-fit:contain}
+.body{padding:10px 12px;display:flex;flex-direction:column;gap:4px} .meta{color:#a9a294;font-size:.85rem}
+.rights{font-size:.82rem;font-weight:700} .rights small{display:block;font-weight:400;color:#a9a294}
+.ok{color:#9ccc8a} .ask{color:#e0a05a} .check{color:#d9d2c4} a{color:#d4a24c;font-size:.85rem}
+#out{display:none;margin:0 20px 20px;width:calc(100% - 40px);height:140px;background:#2a2d31;color:#ece6da;border:1px solid #363a40}
+</style></head><body>
+<header><h1>Photo picks</h1><span id="count">0 picked</span><button id="copy">Copy my picks</button>
+<span class="meta">Tick the photos you want, press Copy, and paste the list back into the chat.</span></header>
+<p class="intro">39 photos found in archives that are not on your map yet, grouped by archive. “Free to use” means public domain or an open license;
+“Ask the archive” means the archive asks for permission or a fee for some uses. Nothing has been downloaded.</p>
+<textarea id="out" readonly></textarea>
+<div class="grid"><label class="card"><input type="checkbox" data-i="0">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/135/thumbnail" alt=""></div>
+<div class="body"><b>Directinginspecting...East Bear Ridge Colliery</b>
+<div class="meta">East Bear Ridge Colliery · 1896</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/135" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="1">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/2f7d2da5e46e83e7540b65c2e067ded2" alt=""></div>
+<div class="body"><b>Ellangowan Colliery, Shenandoah, Schuylkill County, Pennsylvania</b>
+<div class="meta">Ellangowan Colliery · 1884</div>
+<div class="meta">Smithsonian Institution Archives</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="http://collections.si.edu/search/results.htm?q=record_ID=siris_arc_387341&amp;repo=DPLA" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="2">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/68c5c256a63a7eb28e240acac5786d2b" alt=""></div>
+<div class="body"><b>Picking Slate and Bony Coal</b>
+<div class="meta">Ellangowan Colliery · 1884</div>
+<div class="meta">Smithsonian Institution Archives</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="http://collections.si.edu/search/results.htm?q=record_ID=siris_arc_387333&amp;repo=DPLA" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="3">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/201/thumbnail" alt=""></div>
+<div class="body"><b>Indian Ridge Colliery, breast No.1, Eastern PA.</b>
+<div class="meta">Indian Ridge Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/201" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="4">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/190/thumbnail" alt=""></div>
+<div class="body"><b>Arnaux Electric Light Plant, Kohinoor Colliery</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/190" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="5">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/170/thumbnail" alt=""></div>
+<div class="body"><b>Coal Breaker, Kohinoor Colliery, Eastern PA.</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/170" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="6">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/143/thumbnail" alt=""></div>
+<div class="body"><b>Coal vein, Minersat work, Kohinoor Colliery</b>
+<div class="meta">Kohinoor Colliery · 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/143" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="7">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/199/thumbnail" alt=""></div>
+<div class="body"><b>Gangway from breast No.39, Kohinoor Colliery</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/199" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="8">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/166/thumbnail" alt=""></div>
+<div class="body"><b>George Bretz [?] photographing; Kohinoor Colliery</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/166" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="9">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/184/thumbnail" alt=""></div>
+<div class="body"><b>Kohinoor Colliery [Koohinor]</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/184" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="10">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/44/thumbnail" alt=""></div>
+<div class="body"><b>Kolinoor Colliery interior view</b>
+<div class="meta">Kohinoor Colliery · c. 1880s</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/44" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="11">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/168/thumbnail" alt=""></div>
+<div class="body"><b>Lift Operator, Kohinoor Colliery, Eastern PA.</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/168" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="12">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/165/thumbnail" alt=""></div>
+<div class="body"><b>Miner using coal auger, Kohinoor Colliery, E. PA.</b>
+<div class="meta">Kohinoor Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/165" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="13">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/139/thumbnail" alt=""></div>
+<div class="body"><b>Shenandoah City Colliery</b>
+<div class="meta">Shenandoah City Colliery · c. 1880s</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/139" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="14">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/183/thumbnail" alt=""></div>
+<div class="body"><b>Shenandoah City Colliery gangway, Eastern PA.</b>
+<div class="meta">Shenandoah City Colliery · c. 1884</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/183" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="15">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/30/thumbnail" alt=""></div>
+<div class="body"><b>Shenandoah City Colliery, Minersdrilling HOLES.</b>
+<div class="meta">Shenandoah City Colliery · 1880s/1977</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/30" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="16">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/fd4646277fc41b643418c067a63f59af" alt=""></div>
+<div class="body"><b>Shenandoah City Colliery, Shenandoah, Schuylkill County, Pennsylvania</b>
+<div class="meta">Shenandoah City Colliery · 1884</div>
+<div class="meta">Smithsonian Institution Archives</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="http://collections.si.edu/search/results.htm?q=record_ID=siris_arc_387337&amp;repo=DPLA" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="17">
+<div class="img"><img loading="lazy" src="https://contentdm.ad.umbc.edu/digital/api/singleitem/collection/georgebretz/id/163/thumbnail" alt=""></div>
+<div class="body"><b>Boarddirectorsinspecting...Bear Ridge Colliery</b>
+<div class="meta">West Bear Ridge Colliery · 1890</div>
+<div class="meta">University of Maryland, Baltimore County — George Bretz Collection</div>
+<div class="rights ask">Ask the archive<small>Holder: The Photography Collections, UMBC. Bretz died 1895; check UMBC terms before use.</small></div>
+<a href="https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/163" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="18">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Schuylkill County, Ashland, Pa., Bast Colliery, 0019A</b>
+<div class="meta">Bast Colliery · 1906-08-10 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1195563" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="19">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Schuylkill County, Ashland, Pa., Bast Colliery, 0019B</b>
+<div class="meta">Bast Colliery · 1906-08-10 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1195259" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="20">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0126A</b>
+<div class="meta">Glen Burn Colliery · 1908-10-23 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1185681" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="21">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0126B</b>
+<div class="meta">Glen Burn Colliery · 1908-10-23 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1185081" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="22">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0127A</b>
+<div class="meta">Glen Burn Colliery · date unknown</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1185701" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="23">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0127B</b>
+<div class="meta">Glen Burn Colliery · date unknown</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1185087" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="24">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/f1cd351871aaeaa7c5a674ab1d7a7e88" alt=""></div>
+<div class="body"><b>Cave-in at Lawrence Colliery near Mahanoy Place</b>
+<div class="meta">Lawrence Colliery · date unknown</div>
+<div class="meta">Archives Center, National Museum of American History</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="http://collections.si.edu/search/results.htm?q=record_ID=NMAH.AC.1013_ref6735&amp;repo=DPLA" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="25">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Schuylkill County, Ashland, Pa., Potts Colliery, 0020A</b>
+<div class="meta">Locustdale (Potts) Colliery · 1905-12-21 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1195571" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="26">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Schuylkill County, Ashland, Pa., Potts Colliery, 0020B</b>
+<div class="meta">Locustdale (Potts) Colliery · 1905-12-21 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1195271" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="27">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Northumberland County, Shamokin, Pa., Collieries, Luke Fidler Colliery, 0123A</b>
+<div class="meta">Luke Fidler Colliery · 1913-09-02 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1185693" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="28">
+<div class="img"><span>no preview</span></div>
+<div class="body"><b>Northumberland County, Shamokin, Pa., Collieries, Luke Fidler Colliery, 0123B</b>
+<div class="meta">Luke Fidler Colliery · 1913-09-02 00:00:00</div>
+<div class="meta">Pennsylvania State Archives</div>
+<div class="rights ask">Ask the archive<small>Commercial use of this image requires permission and may be subject to a fee. Contact Pennsylvania State Archives Metadata Original record Enriched JSON-LD</small></div>
+<a href="https://oa-psa.libnova.com/view/1185077" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="29">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/0e23dfe3a4157c00a193dea40ed2e341" alt=""></div>
+<div class="body"><b>Silt bank at Luke Fidler Colliery, Susquehanna Collieries Company</b>
+<div class="meta">Luke Fidler Colliery · Summer 1926</div>
+<div class="meta">Pennsylvania Geological Survey Supporting Institution POWER Library as sponsor and HSLC as maintainer</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aspgsl-photo_1820" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="30">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/1166e2592b91a91d52f3a480108dcc75" alt=""></div>
+<div class="body"><b>Mahanoy Colliery, Schuylkill County.</b>
+<div class="meta">Mahanoy City Colliery · 1850</div>
+<div class="meta">The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="https://digitalcollections.nypl.org/items/7ef72560-c564-012f-edc7-58d385a7bc34" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="31">
+<div class="img"><img loading="lazy" src="https://dp.la/thumb/21099c17a82ba428f64d2e3e10b795bc" alt=""></div>
+<div class="body"><b>Mahanoy Colliery.</b>
+<div class="meta">Mahanoy City Colliery · 1864</div>
+<div class="meta">The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography</div>
+<div class="rights check">Rights not stated<small>Rights not stated on the DPLA record; check the archive page.</small></div>
+<a href="https://digitalcollections.nypl.org/items/7e8e0450-c564-012f-3cd1-58d385a7bc34" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="32">
+<div class="img"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Bretz%2C_Kohinoor_Mine%2C_1884.jpg/500px-Bretz%2C_Kohinoor_Mine%2C_1884.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt=""></div>
+<div class="body"><b>Bretz, Kohinoor Mine, 1884</b>
+<div class="meta">Kohinoor Colliery · circa 1884</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:Bretz,_Kohinoor_Mine,_1884.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="33">
+<div class="img"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mahanoy_Colliery%2C_by_Allen%2C_A._M._%28Amos_M.%29%2C_1823-1907.jpg/500px-Mahanoy_Colliery%2C_by_Allen%2C_A._M._%28Amos_M.%29%2C_1823-1907.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt=""></div>
+<div class="body"><b>Mahanoy Colliery. Alternate Title: Scenery of Schuylkill County, Pa. 39.</b>
+<div class="meta">Mahanoy City Colliery · Created: 1864-1866. Coverage: 1860?-1900?. Source Imprint: 1860?-1900?. Digital item published 7-18-2005; updated 2-13-2009.</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:Mahanoy_Colliery,_by_Allen,_A._M._(Amos_M.),_1823-1907.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="34">
+<div class="img"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/1908-07-17_Breaker_boys_at_dinner_hour%2C_Maple_Hill_Colliery%2C_Mahanoy_City%2C_PA_A.jpg/500px-1908-07-17_Breaker_boys_at_dinner_hour%2C_Maple_Hill_Colliery%2C_Mahanoy_City%2C_PA_A.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt=""></div>
+<div class="body"><b>1908-07-17 Breaker boys at dinner hour, Maple Hill Colliery, Mahanoy City, PA A</b>
+<div class="meta">Maple Hill Colliery · 1908</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:1908-07-17_Breaker_boys_at_dinner_hour,_Maple_Hill_Colliery,_Mahanoy_City,_PA_A.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="35">
+<div class="img"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Reliance_Breaker.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt=""></div>
+<div class="body"><b>Reliance Breaker.jpg</b>
+<div class="meta">Reliance Colliery · 1900-02-01</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:Reliance_Breaker.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="36">
+<div class="img"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sayre_colliery.jpg/500px-Sayre_colliery.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt=""></div>
+<div class="body"><b>Sayre colliery</b>
+<div class="meta">Sayre Colliery · 1926</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:Sayre_colliery.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="37">
+<div class="img"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Coal_breaker_separator.jpg/500px-Coal_breaker_separator.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt=""></div>
+<div class="body"><b>Coal breaker separator</b>
+<div class="meta">Saint Nicholas Colliery / St. Nicholas Breaker · 1938</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:Coal_breaker_separator.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label><label class="card"><input type="checkbox" data-i="38">
+<div class="img"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Coaljig_stnicholasbreaker.jpg/500px-Coaljig_stnicholasbreaker.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt=""></div>
+<div class="body"><b>Coaljig stnicholasbreaker</b>
+<div class="meta">Saint Nicholas Colliery / St. Nicholas Breaker · 1938</div>
+<div class="meta">Wikimedia Commons</div>
+<div class="rights ok">Free to use<small>Public domain Public domain</small></div>
+<a href="https://commons.wikimedia.org/wiki/File:Coaljig_stnicholasbreaker.jpg" target="_blank" rel="noopener">Open at the archive ↗</a></div></label></div>
+<script>
+var DATA=[{"title": "Directinginspecting...East Bear Ridge Colliery", "colliery": "East Bear Ridge Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "1896", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/135"}, {"title": "Ellangowan Colliery, Shenandoah, Schuylkill County, Pennsylvania", "colliery": "Ellangowan Colliery", "archive": "Smithsonian Institution Archives", "date": "1884", "url": "http://collections.si.edu/search/results.htm?q=record_ID=siris_arc_387341&repo=DPLA"}, {"title": "Picking Slate and Bony Coal", "colliery": "Ellangowan Colliery", "archive": "Smithsonian Institution Archives", "date": "1884", "url": "http://collections.si.edu/search/results.htm?q=record_ID=siris_arc_387333&repo=DPLA"}, {"title": "Indian Ridge Colliery, breast No.1, Eastern PA.", "colliery": "Indian Ridge Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/201"}, {"title": "Arnaux Electric Light Plant, Kohinoor Colliery", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/190"}, {"title": "Coal Breaker, Kohinoor Colliery, Eastern PA.", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/170"}, {"title": "Coal vein, Minersat work, Kohinoor Colliery", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/143"}, {"title": "Gangway from breast No.39, Kohinoor Colliery", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/199"}, {"title": "George Bretz [?] photographing; Kohinoor Colliery", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/166"}, {"title": "Kohinoor Colliery [Koohinor]", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/184"}, {"title": "Kolinoor Colliery interior view", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1880s", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/44"}, {"title": "Lift Operator, Kohinoor Colliery, Eastern PA.", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/168"}, {"title": "Miner using coal auger, Kohinoor Colliery, E. PA.", "colliery": "Kohinoor Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/165"}, {"title": "Shenandoah City Colliery", "colliery": "Shenandoah City Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1880s", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/139"}, {"title": "Shenandoah City Colliery gangway, Eastern PA.", "colliery": "Shenandoah City Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "c. 1884", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/183"}, {"title": "Shenandoah City Colliery, Minersdrilling HOLES.", "colliery": "Shenandoah City Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "1880s/1977", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/30"}, {"title": "Shenandoah City Colliery, Shenandoah, Schuylkill County, Pennsylvania", "colliery": "Shenandoah City Colliery", "archive": "Smithsonian Institution Archives", "date": "1884", "url": "http://collections.si.edu/search/results.htm?q=record_ID=siris_arc_387337&repo=DPLA"}, {"title": "Boarddirectorsinspecting...Bear Ridge Colliery", "colliery": "West Bear Ridge Colliery", "archive": "University of Maryland, Baltimore County — George Bretz Collection", "date": "1890", "url": "https://contentdm.ad.umbc.edu/digital/collection/georgebretz/id/163"}, {"title": "Schuylkill County, Ashland, Pa., Bast Colliery, 0019A", "colliery": "Bast Colliery", "archive": "Pennsylvania State Archives", "date": "1906-08-10 00:00:00", "url": "https://oa-psa.libnova.com/view/1195563"}, {"title": "Schuylkill County, Ashland, Pa., Bast Colliery, 0019B", "colliery": "Bast Colliery", "archive": "Pennsylvania State Archives", "date": "1906-08-10 00:00:00", "url": "https://oa-psa.libnova.com/view/1195259"}, {"title": "Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0126A", "colliery": "Glen Burn Colliery", "archive": "Pennsylvania State Archives", "date": "1908-10-23 00:00:00", "url": "https://oa-psa.libnova.com/view/1185681"}, {"title": "Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0126B", "colliery": "Glen Burn Colliery", "archive": "Pennsylvania State Archives", "date": "1908-10-23 00:00:00", "url": "https://oa-psa.libnova.com/view/1185081"}, {"title": "Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0127A", "colliery": "Glen Burn Colliery", "archive": "Pennsylvania State Archives", "date": "", "url": "https://oa-psa.libnova.com/view/1185701"}, {"title": "Northumberland County, Shamokin, Pa., Collieries, Cameron Colliery, 0127B", "colliery": "Glen Burn Colliery", "archive": "Pennsylvania State Archives", "date": "", "url": "https://oa-psa.libnova.com/view/1185087"}, {"title": "Cave-in at Lawrence Colliery near Mahanoy Place", "colliery": "Lawrence Colliery", "archive": "Archives Center, National Museum of American History", "date": "", "url": "http://collections.si.edu/search/results.htm?q=record_ID=NMAH.AC.1013_ref6735&repo=DPLA"}, {"title": "Schuylkill County, Ashland, Pa., Potts Colliery, 0020A", "colliery": "Locustdale (Potts) Colliery", "archive": "Pennsylvania State Archives", "date": "1905-12-21 00:00:00", "url": "https://oa-psa.libnova.com/view/1195571"}, {"title": "Schuylkill County, Ashland, Pa., Potts Colliery, 0020B", "colliery": "Locustdale (Potts) Colliery", "archive": "Pennsylvania State Archives", "date": "1905-12-21 00:00:00", "url": "https://oa-psa.libnova.com/view/1195271"}, {"title": "Northumberland County, Shamokin, Pa., Collieries, Luke Fidler Colliery, 0123A", "colliery": "Luke Fidler Colliery", "archive": "Pennsylvania State Archives", "date": "1913-09-02 00:00:00", "url": "https://oa-psa.libnova.com/view/1185693"}, {"title": "Northumberland County, Shamokin, Pa., Collieries, Luke Fidler Colliery, 0123B", "colliery": "Luke Fidler Colliery", "archive": "Pennsylvania State Archives", "date": "1913-09-02 00:00:00", "url": "https://oa-psa.libnova.com/view/1185077"}, {"title": "Silt bank at Luke Fidler Colliery, Susquehanna Collieries Company", "colliery": "Luke Fidler Colliery", "archive": "Pennsylvania Geological Survey Supporting Institution POWER Library as sponsor and HSLC as maintainer", "date": "Summer 1926", "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aspgsl-photo_1820"}, {"title": "Mahanoy Colliery, Schuylkill County.", "colliery": "Mahanoy City Colliery", "archive": "The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography", "date": "1850", "url": "https://digitalcollections.nypl.org/items/7ef72560-c564-012f-edc7-58d385a7bc34"}, {"title": "Mahanoy Colliery.", "colliery": "Mahanoy City Colliery", "archive": "The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography", "date": "1864", "url": "https://digitalcollections.nypl.org/items/7e8e0450-c564-012f-3cd1-58d385a7bc34"}, {"title": "Bretz, Kohinoor Mine, 1884", "colliery": "Kohinoor Colliery", "archive": "Wikimedia Commons", "date": "circa 1884", "url": "https://commons.wikimedia.org/wiki/File:Bretz,_Kohinoor_Mine,_1884.jpg"}, {"title": "Mahanoy Colliery. Alternate Title: Scenery of Schuylkill County, Pa. 39.", "colliery": "Mahanoy City Colliery", "archive": "Wikimedia Commons", "date": "Created: 1864-1866. Coverage: 1860?-1900?. Source Imprint: 1860?-1900?. Digital item published 7-18-2005; updated 2-13-2009.", "url": "https://commons.wikimedia.org/wiki/File:Mahanoy_Colliery,_by_Allen,_A._M._(Amos_M.),_1823-1907.jpg"}, {"title": "1908-07-17 Breaker boys at dinner hour, Maple Hill Colliery, Mahanoy City, PA A", "colliery": "Maple Hill Colliery", "archive": "Wikimedia Commons", "date": "1908", "url": "https://commons.wikimedia.org/wiki/File:1908-07-17_Breaker_boys_at_dinner_hour,_Maple_Hill_Colliery,_Mahanoy_City,_PA_A.jpg"}, {"title": "Reliance Breaker.jpg", "colliery": "Reliance Colliery", "archive": "Wikimedia Commons", "date": "1900-02-01", "url": "https://commons.wikimedia.org/wiki/File:Reliance_Breaker.jpg"}, {"title": "Sayre colliery", "colliery": "Sayre Colliery", "archive": "Wikimedia Commons", "date": "1926", "url": "https://commons.wikimedia.org/wiki/File:Sayre_colliery.jpg"}, {"title": "Coal breaker separator", "colliery": "Saint Nicholas Colliery / St. Nicholas Breaker", "archive": "Wikimedia Commons", "date": "1938", "url": "https://commons.wikimedia.org/wiki/File:Coal_breaker_separator.jpg"}, {"title": "Coaljig stnicholasbreaker", "colliery": "Saint Nicholas Colliery / St. Nicholas Breaker", "archive": "Wikimedia Commons", "date": "1938", "url": "https://commons.wikimedia.org/wiki/File:Coaljig_stnicholasbreaker.jpg"}];
+function upd(){document.getElementById('count').textContent=document.querySelectorAll('input:checked').length+' picked';}
+document.querySelectorAll('input').forEach(function(c){c.addEventListener('change',upd);});
+document.getElementById('copy').onclick=function(){
+  var t=[].map.call(document.querySelectorAll('input:checked'),function(c){var d=DATA[c.dataset.i];return '- '+d.title+' ('+d.colliery+', '+(d.date||'n.d.')+') '+d.url;}).join('\n');
+  var o=document.getElementById('out'); o.style.display='block'; o.value=t||'(nothing ticked)'; o.select();
+  try{navigator.clipboard.writeText(t);this.textContent='Copied';}catch(e){}
+};
+</script></body></html>

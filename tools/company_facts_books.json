@@ -1,0 +1,815 @@
+{
+ "about": "Company facts from old county histories and an archive finding aid, read 2026-11-24. Book texts are archive.org OCR scans; facts were kept only where the passage clearly names the same firm at the same colliery as the colliery record, and years were left out where the scan is unreadable. Paraphrased; 'per X' marks where a source disagrees with the colliery record.",
+ "sources": {
+  "phmc-mg-463": {
+   "citation": "Pennsylvania State Archives, Manuscript Group 463, Susquehanna Coal Company Records, 1878-1916 (finding aid)",
+   "url": "https://www.phmc.state.pa.us/bah/dam/mg/mg463.htm",
+   "type": "other",
+   "accessed": "2026-11-24"
+  },
+  "bell-1891": {
+   "citation": "Herbert C. Bell (ed.), History of Northumberland County, Pennsylvania, 1891 (coal-field chapters by Dr. J. J. John)",
+   "url": "https://archive.org/details/historyofnorthum00bell",
+   "type": "Bell 1891",
+   "accessed": "2026-11-24"
+  },
+  "munsell-1881": {
+   "citation": "History of Schuylkill County, Pa., W. W. Munsell & Co., 1881",
+   "url": "https://archive.org/details/historyofschuylk00newy",
+   "type": "book",
+   "accessed": "2026-11-24"
+  },
+  "schalck-henning-1907": {
+   "citation": "Adolf W. Schalck and D. C. Henning (eds.), History of Schuylkill County, Pennsylvania, 1907 (vols. 1 and 2)",
+   "url": "https://archive.org/details/historyofschuylk0002adol",
+   "type": "book",
+   "accessed": "2026-11-24"
+  },
+  "battle-1887": {
+   "citation": "J. H. Battle (ed.), History of Columbia and Montour Counties, Pennsylvania, 1887",
+   "url": "https://archive.org/details/cu31924006232577",
+   "type": "book",
+   "accessed": "2026-11-24"
+  }
+ },
+ "companies": {
+  "susquehanna-coal-company": {
+   "facts": [
+    {
+     "label": "Incorporated",
+     "value": "April 1867, as the Pittston Railroad and Coal Company; renamed the Susquehanna Coal Company in February 1869",
+     "source": "phmc-mg-463"
+    },
+    {
+     "label": "Coal lands",
+     "value": "5,823 acres on both sides of the Susquehanna River at Nanticoke Dam",
+     "source": "phmc-mg-463"
+    },
+    {
+     "label": "Stockholders",
+     "value": "Much of its stock was owned by the Pennsylvania Railroad and the Pennsylvania Canal Company; its capital stock was still owned by the railroad in 1917",
+     "railroad": "prr",
+     "source": "phmc-mg-463"
+    },
+    {
+     "label": "Northumberland County mines",
+     "value": "Seven, in the Shamokin area: Cameron, Luke Fidler, Hickory Ridge, Hickory Swamp, Pennsylvania, Richards and Scott",
+     "source": "phmc-mg-463"
+    },
+    {
+     "label": "1913",
+     "value": "The Pennsylvania Railroad disposed of its holdings in anthracite coal companies, including this one",
+     "source": "phmc-mg-463"
+    },
+    {
+     "label": "End of mining",
+     "value": "1917: sold its mining properties to the Susquehanna Collieries Company and stopped mining and selling coal",
+     "company": "susquehanna-collieries-company",
+     "source": "phmc-mg-463"
+    },
+    {
+     "label": "Records",
+     "value": "Pay rolls, time books and ledgers, 1878-1916, at the Pennsylvania State Archives (MG-463)",
+     "source": "phmc-mg-463"
+    }
+   ]
+  },
+  "susquehanna-collieries-company": {
+   "facts": [
+    {
+     "label": "Took over",
+     "value": "The Susquehanna Coal Company's mining properties in 1917",
+     "company": "susquehanna-coal-company",
+     "source": "phmc-mg-463"
+    }
+   ]
+  },
+  "union-coal-company": {
+   "facts": [
+    {
+     "label": "Took over",
+     "value": "The Hickory Swamp and Pennsylvania collieries on April 1, 1884, from the Mineral Railroad and Mining Company",
+     "company": "mineral-railroad-and-mining-company",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Third colliery",
+     "value": "Acquired the Hickory Ridge colliery on May 6, in 1886 or 1887 (the year isn't clear in Bell's text)",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Superintendent",
+     "value": "Holden Chester, from 1885 (earlier superintendent of the Mineral Railroad and Mining Company, 1878-1880)",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Breakers",
+     "value": "New breakers were built for it at Hickory Swamp, Luke Fidler, Cameron and Hickory Ridge (Bell, biography of the builder)",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "mineral-railroad-and-mining-company": {
+   "facts": [
+    {
+     "label": "Handed over",
+     "value": "The Hickory Swamp and Pennsylvania collieries to the Union Coal Company on April 1, 1884",
+     "company": "union-coal-company",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Superintendent",
+     "value": "Holden Chester, from March 1878 to 1880",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "isaac-may-and-company": {
+   "facts": [
+    {
+     "label": "Burnside lease",
+     "value": "Leased the Burnside colliery in July 1871 and ran it for a number of years",
+     "source": "bell-1891"
+    },
+    {
+     "label": "1880 firm",
+     "value": "Battle describes a firm of this name formed in 1880 by George Troutman with Isaac May, Harry Morgan and James May, working a slope west of Centralia: about 400 men and boys, 103,000 tons in 1885, coal sold mainly in New York and shipped on the Lehigh Valley Railroad. Whether it is the same firm as at Burnside isn't stated.",
+     "company": "george-troutman",
+     "railroad": "lv",
+     "source": "battle-1887"
+    }
+   ]
+  },
+  "george-troutman": {
+   "facts": [
+    {
+     "label": "Born",
+     "value": "May 23, 1835, in Schuylkill County, son of Jacob and Rosina (Gabelbecker) Troutman, both from Alsace",
+     "source": "battle-1887"
+    },
+    {
+     "label": "Career",
+     "value": "Breaker boy and miner; inside foreman at Stewartsville (from 1861) and Girard collieries; foreman at the Continental colliery; then mined on his own west of Centralia",
+     "source": "battle-1887"
+    },
+    {
+     "label": "Partnership",
+     "value": "Formed Isaac May & Co. in 1880 with Isaac May, Harry Morgan and James May",
+     "company": "isaac-may-and-company",
+     "source": "battle-1887"
+    }
+   ]
+  },
+  "bird-douty-and-john": {
+   "facts": [
+    {
+     "label": "Partners",
+     "value": "Joseph Bird, John B. Douty and Dr. J. J. John",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Big Mountain lease",
+     "value": "Leased the Big Mountain colliery in 1856",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Changes",
+     "value": "Dr. John sold his interest in August 1857; Douty withdrew in 1859 to take charge of the Henry Clay colliery; Bird became sole lessee and later sold the lease to the Bird Coal and Iron Company",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Note",
+     "value": "Dr. J. J. John, a partner, later wrote Bell's chapters on the Shamokin coal field",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "j-langdon-and-company": {
+   "facts": [
+    {
+     "label": "Owner",
+     "value": "J. Langdon of Elmira, New York; his manager at Shamokin was Alexander Fulton",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Hickory Ridge",
+     "value": "Built the Hickory Ridge breaker, on land leased from the Northern Central Railway Company, in 1870",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Henry Clay",
+     "value": "Took charge of the Henry Clay colliery and completed a large breaker at the Henry Clay shaft in 1877",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Neilson",
+     "value": "As J. Langdon & Company (incorporated), started the Neilson breaker on June 9, 1887, with A. H. Storrs as superintendent",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "thomas-m-righter-and-company": {
+   "facts": [
+    {
+     "label": "Formed",
+     "value": "January 1, 1886, when the Mount Carmel colliery firm Montelius, Righter & Company was renamed after the deaths of partners William and A. M. Montelius",
+     "company": "william-montelius",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Earlier firm",
+     "value": "Montelius, Righter & Company, from April 1, 1882: William Montelius, A. M. Montelius, Thomas M. Righter and E. B. Leisenring",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Coal Ridge",
+     "value": "Leased the Coal Ridge colliery and broke through into its flooded old workings in November 1890 (Mt. Carmel News, Nov. 15, 1890, quoted by Bell)",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "william-montelius": {
+   "facts": [
+    {
+     "label": "Mount Carmel colliery",
+     "value": "Became its lessee after working at Green Ridge and ran it for a number of years; the firm became Montelius, Robertson & Company and, on April 1, 1882, Montelius, Righter & Company",
+     "company": "thomas-m-righter-and-company",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Died",
+     "value": "Before January 1, 1886",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "abraham-focht": {
+   "facts": [
+    {
+     "label": "Schuylkill Colliery",
+     "value": "Opened it in 1863 and began shipping coal in spring 1864; sold the works in 1865 to Focht, Whitaker & Co.",
+     "company": "focht-whittaker-and-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "focht-whittaker-and-company": {
+   "facts": [
+    {
+     "label": "Schuylkill Colliery",
+     "value": "Bought it in 1865 and ran it until 1877, when it passed to the Philadelphia and Reading Coal and Iron Company",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "focht-and-althouse": {
+   "facts": [
+    {
+     "label": "Boston Run Colliery",
+     "value": "Opened it in 1862 (per Munsell); the firm became Althouse & Brother when Mr. Focht retired",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "kendrick-dovey-and-davis": {
+   "facts": [
+    {
+     "label": "Partners",
+     "value": "William Kendrick, John J. Dovey and David Davis; Munsell calls the firm William Kendrick & Co.",
+     "company": "william-kendrick-and-company",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Indian Ridge",
+     "value": "Opened the colliery in 1870 and sold their interest in 1873 (per Munsell) to the Philadelphia and Reading Coal and Iron Company",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "william-kendrick-and-company": {
+   "facts": [
+    {
+     "label": "William Kendrick",
+     "value": "First president of the anthracite board of trade of the Schuylkill region, organized November 19, 1869",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Indian Ridge",
+     "value": "Munsell names this firm (Kendrick, Dovey and Davis) as opening the Indian Ridge colliery in 1870",
+     "company": "kendrick-dovey-and-davis",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "kendrick-and-tyson": {
+   "facts": [
+    {
+     "label": "Gilberton Colliery",
+     "value": "Opened it in 1862 and built a small breaker; first coal shipped in 1863",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "gilberton-coal-company": {
+   "facts": [
+    {
+     "label": "Organized",
+     "value": "Spring 1864, with James Sturgis as president, succeeding Kendrick & Tyson at the Gilberton colliery",
+     "company": "kendrick-and-tyson",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "End",
+     "value": "Failed; the colliery went to trustees and in March 1879 to the Philadelphia and Reading Coal and Iron Company",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "samuel-e-griscom-and-company": {
+   "facts": [
+    {
+     "label": "Organized",
+     "value": "1863",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Partners",
+     "value": "Samuel E. Griscom; E. G. Brooke of Birdsboro; and Seyfert, McManus & Co. (later the Reading Iron Works) of Reading",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Purpose",
+     "value": "To mine coal for making iron at Reading and Birdsboro",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Leases",
+     "value": "Secured in 1864, on land two miles southwest of Shenandoah",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "william-penn-coal-company": {
+   "facts": [
+    {
+     "label": "In 1881",
+     "value": "Its works were the second largest in Schuylkill County; the village of William Penn grew up around them, with about a hundred company houses, a company office and store",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "emanuel-bast": {
+   "facts": [
+    {
+     "label": "Bast Colliery",
+     "value": "Bought his father's interest about 1860 (per Munsell) and sold to the Philadelphia and Reading Coal and Iron Company about ten years later",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Other business",
+     "value": "In 1872 one of the partners in the Ringgold Iron and Coal Company, which built a blast furnace at New Ringgold",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "knickerbocker-coal-company": {
+   "facts": [
+    {
+     "label": "Bought the colliery",
+     "value": "March 1865, from M. P. Fowler and Henry Huhn (as the scan reads), who opened it in 1864",
+     "company": "fowler-and-kuhn",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "President",
+     "value": "Isaac I. Hayes, the Arctic explorer",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Sold",
+     "value": "January 1, 1873, to the Philadelphia and Reading Coal and Iron Company; $225,000 had been spent on the colliery by then",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "suffolk-coal-company": {
+   "facts": [
+    {
+     "label": "Bought the colliery",
+     "value": "February 1864, from Pliny Fisk, who opened it in 1863",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Breaker",
+     "value": "Built in 1864; capacity 750 tons a day",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "thomas-coal-company": {
+   "facts": [
+    {
+     "label": "Kehley Run Colliery",
+     "value": "Operator since 1867 (opened 1864 by Jacob Frill, Fisher and J. B. Reber); shipped 1,047,153 tons up to January 1, 1880",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Superintendent",
+     "value": "Jonathan Wasley, from 1867 until he died in the mine from gas on July 28, 1880",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "mammoth-vein-consolidated-coal-company": {
+   "facts": [
+    {
+     "label": "Draper works",
+     "value": "Bought them from a man named Smith, who opened a drift in 1863; sank the first slope in 1869, 400 feet deep",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Became",
+     "value": "Reorganized soon afterwards as the Hickory Coal Company, with J. W. Draper as president",
+     "company": "hickory-coal-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "hickory-coal-company": {
+   "facts": [
+    {
+     "label": "Formed",
+     "value": "By reorganizing the Mammoth Vein Consolidated Coal Company; president J. W. Draper, after whom the colliery was named",
+     "company": "mammoth-vein-consolidated-coal-company",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "End",
+     "value": "Built the breaker (600 tons a day) and ran the colliery until it failed in 1876 (per Munsell), when it went to trustees",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "lawrence-merkle-and-company": {
+   "facts": [
+    {
+     "label": "Based in",
+     "value": "Minersville",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Lawrence Colliery",
+     "value": "Opened it in 1868 on the north slope of Broad Mountain at Mahanoy Plane and still ran it in 1881; breaker capacity 750 tons a day",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "bear-ridge-coal-company": {
+   "facts": [
+    {
+     "label": "Bear Ridge No. 1",
+     "value": "Took it over in 1870 from Morris, Robinson & Co. and sold it in 1879 to Myers, McCreary & Co.",
+     "company": "myers-mccreary-and-company",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Bear Ridge No. 2",
+     "value": "Drove the old Girard tunnel 80 yards further in 1873, reached the Mammoth vein, and opened No. 2 in 1874",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "myers-mccreary-and-company": {
+   "facts": [
+    {
+     "label": "In 1881",
+     "value": "Owned both Bear Ridge collieries, Nos. 1 and 2, near Mahanoy Plane, bought in 1879 from the Bear Ridge Coal Company",
+     "company": "bear-ridge-coal-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "meyers-mccleary-and-company": {
+   "facts": [
+    {
+     "label": "Spelling",
+     "value": "Munsell spells the 1879-1881 owners of the Bear Ridge collieries 'Myers, McCreary & Co.'; the West Bear Ridge record spells its 1880-1883 operator this way. They may be one firm; that isn't confirmed.",
+     "company": "myers-mccreary-and-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "hill-and-harris": {
+   "facts": [
+    {
+     "label": "Mahanoy City Colliery",
+     "value": "Per Munsell: opened the drift and built a breaker in 1863, shipped first coal in spring 1864, and sold to the Philadelphia and Reading Coal and Iron Company in 1873",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "miller-hoch-and-company": {
+   "facts": [
+    {
+     "label": "Stanton Colliery",
+     "value": "Opened it near Maizeville in 1870 and still ran it in 1881, working the Mammoth vein",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "steele-and-patterson": {
+   "facts": [
+    {
+     "label": "Primrose Colliery",
+     "value": "Opened it in 1861 (per Munsell) and ran it until 1866, when Caleb Kneavles bought it",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "connor-and-patterson": {
+   "facts": [
+    {
+     "label": "Connor and Hammond collieries",
+     "value": "Opened them in June 1862, a mile and a half northeast of Girardville, on the first lease on the Girard estate",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "First coal",
+     "value": "Sent the first car of coal over the Mahanoy and Broad Mountain Railroad on May 30, 1862",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Colonel Connor",
+     "value": "Called by Munsell the pioneer coal operator of the Mahanoy region",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "alfred-lawton": {
+   "facts": [
+    {
+     "label": "Glendon Colliery",
+     "value": "Bought it in 1863 from Abraham Potts and built the breaker two years later; then sold to James B. Boylan",
+     "company": "james-b-boylan",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "james-b-boylan": {
+   "facts": [
+    {
+     "label": "Glendon Colliery",
+     "value": "Bought it from Alfred Lawton and ran it until 1876, when the Delano Land Company took possession",
+     "company": "j-c-hayden-and-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "j-c-hayden-and-company": {
+   "facts": [
+    {
+     "label": "Partners",
+     "value": "J. C. Hayden of Janesville, Pa. (as printed), and Francis Robinson of New York",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Glendon Colliery",
+     "value": "Leased it from the Delano Land Company from 1876",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "george-w-cole": {
+   "facts": [
+    {
+     "label": "Tunnel Ridge Colliery",
+     "value": "Per Munsell: opened it in 1863, built a breaker and began shipping that December; ran it until 1879, when the Philadelphia and Reading Coal and Iron Company bought it",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "heim-goodwill-and-company": {
+   "facts": [
+    {
+     "label": "Leases",
+     "value": "At the start of 1872 leased the Bear Valley and George Fales collieries, newly owned by the Philadelphia and Reading Coal and Iron Company; worked them until 1877, then sold out to the Reading company",
+     "company": "philadelphia-and-reading-coal-and-iron-company",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "shamokin-and-bear-valley-coal-company": {
+   "facts": [
+    {
+     "label": "Tunnel and breaker",
+     "value": "Spent nearly four years driving a tunnel of over 1,000 feet into Mahanoy Mountain, cutting three large veins, then built a large breaker at it on Carbon Run, having been granted the power to mine, prepare and ship coal from its own lands (year unreadable in the scan)",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "maize-and-lewis": {
+   "facts": [
+    {
+     "label": "Partners",
+     "value": "M. F. Maize and a Mr. Lewis, formerly general manager for Packer, Rathburn & Co. of Pottsville (as printed)",
+     "source": "schalck-henning-1907"
+    },
+    {
+     "label": "West Shenandoah Colliery",
+     "value": "Ran it until 1873, when they sold the property",
+     "source": "schalck-henning-1907"
+    }
+   ]
+  },
+  "lee-and-wren": {
+   "facts": [
+    {
+     "label": "Partners",
+     "value": "Ralph R. Lee and George H. Wren, owners of the Grant Iron Works at Mahanoy City from 1866 until Lee retired in 1876",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "Collieries",
+     "value": "Built the Elmwood colliery and sank its slope, and began working the Rough Diamond colliery",
+     "source": "schalck-henning-1907"
+    }
+   ]
+  },
+  "reynolds-roberts-and-company": {
+   "facts": [
+    {
+     "label": "Colliery",
+     "value": "Bought in 1877 the colliery at the head of Fifth Street, Mahanoy City, opened in 1872 by R. Phillips & Co.",
+     "company": "richard-phillips-and-company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "bedford-and-company": {
+   "facts": [
+    {
+     "label": "West Lehigh",
+     "value": "Bought the colliery in 1870 and sank a slope 215 yards on the Buck Mountain vein",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "fisher-hazard": {
+   "facts": [
+    {
+     "label": "West Lehigh",
+     "value": "Became owner in 1874 and built a new breaker (600 tons a day) on the Lehigh Valley Railroad's main line",
+     "railroad": "lv",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "jacob-mowry": {
+   "facts": [
+    {
+     "label": "Arrived",
+     "value": "Came to Shamokin in 1830 and spent 1830-37 locating coal outcrops in the basin",
+     "source": "bell-1891"
+    },
+    {
+     "label": "Big Mountain",
+     "value": "In 1837 was hired by the Lancaster Company to open a drift near where the Big Mountain breaker later stood",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "bancroft-lewis-and-company": {
+   "facts": [
+    {
+     "label": "Colliery",
+     "value": "Opened a colliery near the iron works at Ashland in 1853",
+     "source": "munsell-1881"
+    },
+    {
+     "label": "The Pioneer",
+     "value": "Sent the first coal forwarded by rail straight from a colliery at Ashland, and named their breaker 'The Pioneer' for it",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "brookwood-coal-company": {
+   "facts": [
+    {
+     "label": "Washery",
+     "value": "In 1894 ran a washery at Mahanoy Plane, a $50,000 plant",
+     "source": "schalck-henning-1907"
+    }
+   ]
+  },
+  "sheff-and-black": {
+   "facts": [
+    {
+     "label": "Big Mountain",
+     "value": "Per Bell, the Big Mountain breaker was first leased to 'Sheaff & Black of Lancaster', who worked it for a year or so before it was leased to Bird, Douty & John",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "fulton-and-kendricks": {
+   "facts": [
+    {
+     "label": "Sterling colliery",
+     "value": "Opened in 1876 on Philadelphia and Reading Coal and Iron Company lands north of the Burnside slope, with a large breaker",
+     "source": "bell-1891",
+     "company": "philadelphia-and-reading-coal-and-iron-company"
+    }
+   ]
+  },
+  "fulton-coal-company": {
+   "facts": [
+    {
+     "label": "Coal lands",
+     "value": "A landowning company: the Enterprise Railroad, incorporated March 21, 1865, was to run east and west of the Fulton Coal Company's lands; the lands were later bought up with other tracts by the Reading interests",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "douty-and-baumgartner": {
+   "facts": [
+    {
+     "label": "Ben Franklin colliery",
+     "value": "Per Bell, Douty & Baumgardner began working the Ben Franklin colliery in March 1873 (J. B. Douty died November 15, 1874)",
+     "source": "bell-1891"
+    }
+   ]
+  },
+  "broad-mountain-and-lehigh-coal-company": {
+   "facts": [
+    {
+     "label": "New Boston",
+     "value": "Succeeded the New Boston Coal Mining Company at the New Boston colliery in 1871 and worked it until 1873, when it was reorganized as the Middle Lehigh Company",
+     "source": "munsell-1881",
+     "company": "middle-lehigh-coal-company"
+    }
+   ]
+  },
+  "middle-lehigh-coal-company": {
+   "facts": [
+    {
+     "label": "New Boston",
+     "value": "Formed in 1873 by reorganizing the Broad Mountain and Lehigh Company; owned the New Boston colliery until 1878, when Joseph Hitch bought the personal property and lease",
+     "source": "munsell-1881",
+     "company": "broad-mountain-and-lehigh-coal-company"
+    }
+   ]
+  },
+  "h-r-smith": {
+   "facts": [
+    {
+     "label": "Draper colliery",
+     "value": "Per Munsell, the Draper colliery was opened in 1863 'by a man named Smith', who worked a drift and sold out to the Mammoth Vein Consolidated Coal Company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "peter-jonas-and-david-bowman": {
+   "facts": [
+    {
+     "label": "Copley colliery",
+     "value": "'Opened by the Bowmans at an early day'; bought in 1879 by L. F. Lentz, with David Bowman staying on as superintendent and J. L. Bowman as outside foreman",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "lentz-lilly-and-company-lentz-coal-company": {
+   "facts": [
+    {
+     "label": "Copley colliery",
+     "value": "L. F. Lentz bought the Copley colliery in 1879; it had been known as Lentz, Bowman & Co.'s; 250 tons a day, breaker capacity 1,000 tons",
+     "source": "munsell-1881",
+     "company": "peter-jonas-and-david-bowman"
+    }
+   ]
+  },
+  "emanuel-bast-and-steinhilbert": {
+   "facts": [
+    {
+     "label": "Bast colliery",
+     "value": "Per Munsell, Emanuel Bast bought his father's interest in the Bast colliery about 1860 and sold it some ten years later to the Philadelphia and Reading Coal and Iron Company",
+     "source": "munsell-1881"
+    }
+   ]
+  },
+  "gideon-bast-pearson-and-davis": {
+   "facts": [
+    {
+     "label": "Bast colliery",
+     "value": "Per Munsell, the Bast colliery was opened by 'Bast & Pierson' in 1835, with the first shipment that year (the colliery record gives 1853)",
+     "source": "munsell-1881"
+    }
+   ]
+  }
+ }
+}

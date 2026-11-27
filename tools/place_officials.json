@@ -1,0 +1,35 @@
+{
+"about": "Colliery officials named in the state mine reports.",
+"sources": {
+"pa-mines-1878": {
+"citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1878",
+"url": "https://archive.org/details/reportsofinspect1878penn",
+"type": "other",
+"accessed": "2026-11-26"
+},
+"pa-mines-1873": {
+"citation": "Reports of the Inspectors of Mines of the Anthracite Coal Regions of Pennsylvania for the year 1873",
+"url": "https://archive.org/details/reportsofinspect1873penn",
+"type": "other",
+"accessed": "2026-11-26"
+}
+},
+"rows": [
+{
+"place_id": "locustdale-potts-colliery",
+"year": 1878,
+"name": "Morgan Davis",
+"role": "inside foreman",
+"context": "Generates large quantities of fire-damp, but by the intelligent manage- ment of Morgan Davis, inside foreman, I found plenty of pure air passing thr",
+"source": "pa-mines-1878"
+},
+{
+"place_id": "henry-clay-colliery",
+"year": 1873,
+"name": "John S. Hays",
+"role": "outside foreman",
+"context": "saster that had taken place on the 10th of June, which resulted in the death of John S. Hays, outside foreman ; Michael Mench, Enoch Megenski, Lawren",
+"source": "pa-mines-1873"
+}
+]
+}
