@@ -422,7 +422,7 @@ gnis-crowl-post-office,Crowl Post Office,post office,,,40.86981,-76.5944,,
 gnis-cumbola,Cumbola,village,,,40.71176,-76.13772,,
 gnis-cumbola-post-office,Cumbola Post Office,post office,,,40.71109,-76.13822,,
 gnis-curry-hill,Curry Hill,village,,,41.23814,-75.96325,,
-cuyler-colliery,Cuyler Colliery,colliery,Schuylkill County,,40.81327,-76.26654,,
+cuyler-colliery,Cuyler Colliery,colliery,Schuylkill County,,40.81327,-76.26654,1865,
 gnis-d-and-z-ramp-station,D and Z Ramp Station,locale,,,40.82564,-76.58635,,
 gnis-daleville,Daleville,village,,,41.30508,-75.5138,,
 gnis-dallas,Dallas,village,,,41.33619,-75.96325,,
@@ -704,7 +704,7 @@ gnis-friendsville,Friendsville,village,,,41.91702,-76.04548,,
 gnis-friendsville-post-office,Friendsville Post Office,post office,,,41.91842,-76.04702,,
 gnis-frisbie,Frisbie,village,,,40.66426,-76.06605,,
 gnis-fritz-camp,Fritz Camp,locale,,,41.35286,-76.38661,,
-furnace-colliery,Furnace Colliery,colliery,Schuylkill County,,40.80446,-76.20218,,
+furnace-colliery,Furnace Colliery,colliery,Schuylkill County,,40.80446,-76.20218,1869,1910
 gnis-galilee,Galilee,village,,,41.73509,-75.13962,,
 gnis-galvin-terrace,Galvin Terrace,locale,,,41.40611,-75.65694,,
 gnis-gardinier-corners,Gardinier Corners,locale,,,41.97925,-75.43851,,
@@ -721,7 +721,7 @@ gilberton-colliery,Gilberton Colliery,colliery,Schuylkill County,,40.80243,-76.2
 gnis-gilberton-plant-station,Gilberton Plant Station,locale,,,40.77342,-76.40023,,
 gnis-ginther,Ginther,village,,,40.86036,-76.00271,,
 girard-colliery,Girard Colliery,colliery,Schuylkill County,,40.79013,-76.27488,1863,
-girard-mammoth-colliery,Girard Mammoth Colliery,colliery,Schuylkill County,,40.81425,-76.26504,1856,
+girard-mammoth-colliery,Girard Mammoth Colliery,colliery,Schuylkill County,,40.81425,-76.26504,1856,1943
 gnis-girard-manor,Girard Manor,village,,,40.86731,-76.10104,,
 gnis-girardville,Girardville,village,,,40.79148,-76.28356,,
 gnis-girardville-post-office,Girardville Post Office,post office,,,40.79159,-76.2886,,
@@ -900,7 +900,7 @@ gnis-hetlerville,Hetlerville,village,,,41.01453,-76.26105,,
 gnis-hickory-corners,Hickory Corners,village,,,40.65592,-76.86414,,
 gnis-hickory-grove,Hickory Grove,village,,,41.96841,-75.6713,,
 gnis-hickory-hills,Hickory Hills,village,,,41.03758,-75.82047,,
-hickory-ridge-colliery,Hickory Ridge Colliery,colliery,Northumberland County,,40.80518,-76.49203,1869,1942
+hickory-ridge-colliery,Hickory Ridge Colliery,colliery,Northumberland County,,40.80518,-76.49203,1869,1945
 gnis-hickory-run,Hickory Run,village,,,41.02342,-75.71047,,
 gnis-hickory-run-2,Hickory Run,village,,,41.01064,-75.73241,,
 hickory-swamp-colliery,Hickory Swamp Colliery,colliery,Northumberland County,,40.80067,-76.51351,1868,1928
@@ -1049,7 +1049,7 @@ gnis-keefers,Keefers,village,,,40.87536,-76.72135,,
 gnis-keen,Keen,village,,,41.59286,-75.37379,,
 gnis-keffers,Keffers,village,,,40.61259,-76.4644,,
 gnis-kehler,Kehler,village,,,40.69425,-76.52718,,
-kehley-run-colliery,Kehley Run Colliery,colliery,Schuylkill County,,40.82423,-76.19611,,
+kehley-run-colliery,Kehley Run Colliery,colliery,Schuylkill County,,40.82423,-76.19611,1864,1940
 gnis-kelayres,Kelayres,village,,,40.90092,-76.00354,,
 gnis-kelayres-post-office,Kelayres Post Office,post office,,,40.90098,-76.00376,,
 gnis-kent-gardens,Kent Gardens,village,,,40.29176,-76.78914,,
@@ -1224,7 +1224,7 @@ gnis-locustdale,Locustdale,village,,,40.77731,-76.37606,,
 locustdale-potts-colliery,Locustdale (Potts) Colliery,colliery,At the Schuylkill / Northumberland / Columbia County line,,40.78083,-76.37514,1857,1955
 gnis-locustdale-post-office,Locustdale Post Office,post office,,,40.77779,-76.37272,,
 gnis-lofty,Lofty,village,,,40.86842,-76.02965,,
-logan-colliery,Logan Colliery,colliery,Columbia County,,40.80137,-76.35846,1881,1930
+logan-colliery,Logan Colliery,colliery,Columbia County,,40.80137,-76.35846,1880,1930
 gnis-long-brook,Long Brook,village,,,41.37091,-76.48522,,
 gnis-long-lane-acres,Long Lane Acres,village,,,40.31009,-76.71636,,
 gnis-long-run,Long Run,village,,,40.85565,-75.69991,,
@@ -1403,7 +1403,7 @@ gnis-moosic-industrial-park,Moosic Industrial Park,locale,,,41.36341,-75.71075,,
 gnis-mordansville,Mordansville,village,,,41.06703,-76.49856,,
 gnis-morea,Morea,locale,,,40.78926,-76.17049,,
 gnis-morea-2,Morea,village,,,40.78953,-76.17133,,
-morea-colliery,Morea Colliery,colliery,Schuylkill County,,40.78498,-76.17082,1888,1962
+morea-colliery,Morea Colliery,colliery,Schuylkill County,,40.78498,-76.17082,1888,1972
 gnis-morea-colliery-post-office,Morea Colliery Post Office,post office,,,40.78953,-76.17133,,
 gnis-morgan-manor,Morgan Manor,village,,,41.45591,-75.6813,,
 gnis-moscow,Moscow,village,,,41.33675,-75.51852,,
@@ -1458,7 +1458,7 @@ gnis-nacetown,Nacetown,village,,,40.3887,-76.35218,,
 gnis-nanticoke,Nanticoke,village,,,41.20536,-76.00492,,
 gnis-nanticoke-post-office,Nanticoke Post Office,post office,,,41.20589,-76.00576,,
 gnis-natalie,Natalie,village,,,40.81731,-76.46301,,
-natalie-colliery,Natalie Colliery,colliery,Northumberland County,,40.8182,-76.46724,1895,1947
+natalie-colliery,Natalie Colliery,colliery,Northumberland County,,40.8182,-76.46724,1890,1947
 gnis-national-shaft,National Shaft,mine,,,41.3873,-75.69214,,
 gnis-nay-aug,Nay Aug,village,,,41.39925,-75.58658,,
 gnis-nebraska,Nebraska,village,,,41.52425,-75.53713,,
@@ -1572,7 +1572,7 @@ gnis-outwood,Outwood,village,,,40.54426,-76.47607,,
 gnis-overbrook-gun-club,Overbrook Gun Club,locale,,,41.31952,-75.95964,,
 gnis-overlook,Overlook,village,,,40.82009,-76.57496,,
 gnis-oxford-shaft,Oxford Shaft,mine,,,41.40841,-75.67908,,
-packer-no-4-colliery,Packer No. 4 Colliery,colliery,Schuylkill County,,40.81406,-76.229,,
+packer-no-4-colliery,Packer No. 4 Colliery,colliery,Schuylkill County,,40.81406,-76.229,1875,1933
 gnis-packerton,Packerton,village,,,40.85509,-75.71908,,
 gnis-packerton-junction,Packerton Junction,village,,,40.86342,-75.72102,,
 gnis-painter-den-club,Painter Den Club,locale,,,41.38758,-76.368,,
@@ -1621,7 +1621,7 @@ gnis-peckville-post-office,Peckville Post Office,post office,,,41.4799,-75.58323
 gnis-penbrook,Penbrook,village,,,40.27537,-76.84803,,
 gnis-penn-haven-junction,Penn Haven Junction,village,,,40.94509,-75.74686,,
 gnis-penn-lake-park,Penn Lake Park,village,,,41.11314,-75.77492,,
-pennsylvania-colliery,Pennsylvania Colliery,colliery,Northumberland County,,40.79728,-76.44597,1880,1950
+pennsylvania-colliery,Pennsylvania Colliery,colliery,Northumberland County,,40.79728,-76.44597,1879,1941
 gnis-pennwood,Pennwood,village,,,40.29592,-76.79969,,
 gnis-penobscot,Penobscot,village,,,41.16647,-75.86409,,
 gnis-penryn-park-ymca-camp,Penryn Park YMCA Camp,locale,,,40.24537,-76.39191,,
@@ -1662,7 +1662,7 @@ gnis-plains,Plains,village,,,41.27536,-75.8502,,
 gnis-plains-post-office,Plains Post Office,post office,,,41.28041,-75.85626,,
 gnis-plainsville,Plainsville,village,,,41.29036,-75.84964,,
 gnis-plainville,Plainville,village,,,40.26593,-76.57525,,
-plank-ridge-colliery,Plank Ridge Colliery,colliery,Schuylkill County,,40.82037,-76.19596,,
+plank-ridge-colliery,Plank Ridge Colliery,colliery,Schuylkill County,,40.82037,-76.19596,1860,1884
 gnis-plaza-422-mall,Plaza 422 Mall,locale,,,40.33981,-76.42496,,
 gnis-plaza-500,Plaza 500,locale,,,41.40564,-75.64658,,
 gnis-pleasant-corners,Pleasant Corners,locale,,,40.81065,-75.77936,,
@@ -1714,8 +1714,8 @@ gnis-preston,Preston,village,,,41.20703,-75.90548,,
 gnis-preston-center,Preston Center,locale,,,41.8537,-75.41296,,
 gnis-preston-corner,Preston Corner,village,,,41.82064,-75.36962,,
 gnis-preston-hill,Preston Hill,locale,,,40.79592,-76.293,,
-preston-no-1-colliery,Preston No. 1 Colliery,colliery,Schuylkill County,,40.79708,-76.29068,,
-preston-no-2-colliery,Preston No. 2 Colliery,colliery,Schuylkill County,,40.79835,-76.28787,,
+preston-no-1-colliery,Preston No. 1 Colliery,colliery,Schuylkill County,,40.79708,-76.29068,1859,1878
+preston-no-2-colliery,Preston No. 2 Colliery,colliery,Schuylkill County,,40.79835,-76.28787,1863,1885
 preston-no-3-colliery,Preston No. 3 Colliery,colliery,Schuylkill County,,40.78882,-76.2938,1857,1902
 gnis-preston-park,Preston Park,village,,,41.8812,-75.35601,,
 gnis-preston-park-post-office,Preston Park Post Office,post office,,,41.88046,-75.35271,,
@@ -1864,7 +1864,7 @@ gnis-sangree,Sangree,village,,,40.35509,-76.8008,,
 gnis-satterfield,Satterfield,locale,,,41.51063,-76.408,,
 gnis-satterfield-2,Satterfield,village,,,41.49035,-76.40855,,
 gnis-saylorsville,Saylorsville,village,,,41.04064,-75.69352,,
-sayre-colliery,Sayre Colliery,colliery,Northumberland County,,40.80328,-76.4007,1905,1930
+sayre-colliery,Sayre Colliery,colliery,Northumberland County,,40.80328,-76.4007,1905,1931
 gnis-scale-siding,Scale Siding,locale,,,41.01009,-75.76408,,
 gnis-scanlin,Scanlin,village,,,41.06592,-76.11354,,
 gnis-schaefferstown,Schaefferstown,village,,,40.29843,-76.2944,,
@@ -1911,7 +1911,7 @@ gnis-shellsville,Shellsville,village,,,40.36676,-76.67052,,
 gnis-shenandoah,Shenandoah,village,,,40.82037,-76.20077,,
 shenandoah-city-colliery,Shenandoah City Colliery,colliery,Schuylkill County,,40.81612,-76.19808,1862,1932
 gnis-shenandoah-heights,Shenandoah Heights,village,,,40.82759,-76.20688,,
-packer-no-2-colliery,Shenandoah Lost Creek Colliery (Packer No. 2),colliery,Schuylkill County,,40.81035,-76.24118,1863,
+packer-no-2-colliery,Shenandoah Lost Creek Colliery (Packer No. 2),colliery,Schuylkill County,,40.81035,-76.24118,1863,1936
 gnis-shenandoah-post-office,Shenandoah Post Office,post office,,,40.82231,-76.19993,,
 gnis-sheppton,Sheppton,village,,,40.89759,-76.11771,,
 gnis-sheppton-post-office,Sheppton Post Office,post office,,,40.8974,-76.11748,,
@@ -2154,7 +2154,7 @@ tunnel-ridge-colliery,Tunnel Ridge Colliery,colliery,Schuylkill County,,40.80664
 gnis-turbotville,Turbotville,village,,,41.10203,-76.77107,,
 gnis-turbotville-post-office,Turbotville Post Office,post office,,,41.10673,-76.76743,,
 gnis-turkey-run,Turkey Run,village,,,40.80814,-76.20327,,
-turkey-run-colliery,Turkey Run Colliery,colliery,Schuylkill County,,40.81258,-76.21,,
+turkey-run-colliery,Turkey Run Colliery,colliery,Schuylkill County,,40.81258,-76.21,1869,1900
 gnis-turnersville,Turnersville,village,,,41.31425,-75.47546,,
 gnis-turrell-corners,Turrell Corners,locale,,,41.8998,-76.00492,,
 gnis-tuscarora,Tuscarora,village,,,40.77009,-76.03743,,
