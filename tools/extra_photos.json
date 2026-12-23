@@ -1,5 +1,1007 @@
 {
  "about": "Archive photos added on request go into the colliery map (../anthracite-collieries/data/collieries.geojson) and reach this site from there. Use this file only for photos meant for this site alone.",
- "sources": {},
- "photos": []
+ "sources": {
+  "psa-mg213": {
+   "citation": "Pennsylvania State Archives, MG-213 Postcard Collection, Series 1, County File, PA Digital Archives",
+   "url": "https://oa-psa.libnova.com/",
+   "type": "other",
+   "accessed": "2026-12-20"
+  }
+ },
+ "photos": [
+  {
+   "file": "photos/psa-coal-mining-women-taking-home-coal-from-culm-ban-1137293.webp",
+   "caption": "\"Jim Thorpe (Mauch Chunk), Pa., Coal Mining, Women Taking Home Coal From Culm Bank\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1906-10. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1137293). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-jim-thorpe"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-mining-coal-schutes-1137297.webp",
+   "caption": "\"Jim Thorpe (Mauch Chunk), Pa., Coal Mining, Coal Schutes\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1137297). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-jim-thorpe"
+   ]
+  },
+  {
+   "file": "photos/psa-short-mountain-slope-1152170.webp",
+   "caption": "\"Wiconisco, Pa., Short Mountain Slope\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1907-09-30. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1152170). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wiconisco"
+   ]
+  },
+  {
+   "file": "photos/psa-no-2-shaft-1152182.webp",
+   "caption": "\"Williamstown, Pa., No. 2 Shaft\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1905-03-22. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1152182). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-williamstown"
+   ]
+  },
+  {
+   "file": "photos/psa-the-shaft-susquehanna-colliery-1152184.webp",
+   "caption": "\"Lykens, Pa., The Shaft, Susquehanna Colliery\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Artvue Post Card Co. postcard, postmarked 1939-07-17. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1152184). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-lykens"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-pickers-1167204.webp",
+   "caption": "\"Scranton, Pa., Coal Pickers\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "R. E. Prendergast postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167204). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-and-culm-dump-1167206.webp",
+   "caption": "\"Scranton, Pa., Coal Breaker and Culm Dump\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "R. E. Prendergast postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167206). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-1167208.webp",
+   "caption": "\"Scranton, Pa., Coal Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Souvenir Postcard Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167208). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-burning-culm-dump-1167212.webp",
+   "caption": "\"Scranton, Pa., Burning Culm Dump\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "R. E. Prendergast postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167212). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-interior-of-breaker-boys-at-work-1167214.webp",
+   "caption": "\"Peckville, Pa., Interior of Breaker, Boys at Work\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167214). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-peckville-2"
+   ]
+  },
+  {
+   "file": "photos/psa-pickers-getting-coal-from-waste-dump-1167216.webp",
+   "caption": "\"Pickers Getting Coal from Waste Dump\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Scranton News Co. postcard, postmarked 1913-11-04. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167216). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-modern-colliery-general-view-of-buildings-and-br-1167218.webp",
+   "caption": "\"Modern Colliery, General View of Buildings and Breaker, Anthracite Coal Mine\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Scranton News Co. postcard, postmarked 1935-06-08. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167218). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-1167220.webp",
+   "caption": "\"Scranton, Pa., Coal Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "C. S. Woolworth postcard, postmarked 1907-05. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167220). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-oxford-breaker-1167222.webp",
+   "caption": "\"Scranton, Pa., Oxford Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167222). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-green-ridge-coal-company-breaker-and-west-end-co-1167224.webp",
+   "caption": "\"Scranton, Pa., Green Ridge Coal Company Breaker and West End Coal Company Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "National Art Views Co. postcard, postmarked 1904-11-16. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167224). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-west-end-coal-company-breaker-1167226.webp",
+   "caption": "\"Scranton, Pa., West End Coal Company Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Rotograph Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167226). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-mount-pleasant-coal-breaker-1167228.webp",
+   "caption": "\"Scranton, Pa., Mount Pleasant Coal Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "American News Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167228). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-view-from-west-side-showing-coal-washery-and-cul-1167230.webp",
+   "caption": "\"Scranton, Pa., View from West Side Showing Coal Washery and Culm Pile\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "C. S. Woolworth postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167230). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-penn-coal-company-old-forge-breaker-1167232.webp",
+   "caption": "\"Scranton, Pa., Penn Coal Company, Old Forge Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167232). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-old-forge"
+   ]
+  },
+  {
+   "file": "photos/psa-boiler-house-and-coal-washery-of-bellevue-coal-b-1167234.webp",
+   "caption": "\"Scranton, Pa., Boiler House and Coal Washery of Bellevue Coal Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Hugh C. Leighton Co. postcard, postmarked 1907-11-07. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167234). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-boiler-house-and-coal-washery-of-bellevue-coal-b-1167236.webp",
+   "caption": "\"Scranton, Pa., Boiler House and Coal Washery of Bellevue Coal Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Hugh C. Leighton Co. postcard, postmarked 1911-08-28. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167236). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-0320-1167240.webp",
+   "caption": "\"Scranton, Pa., Coal Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Souvenir Postcard Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167240). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-boiler-house-and-coal-washery-of-bellevue-coal-b-1167242.webp",
+   "caption": "\"Scranton, Pa., Boiler House and Coal Washery of Bellevue Coal Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Scranton News Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167242). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-oxford-breaker-0332-1167248.webp",
+   "caption": "\"Scranton, Pa., Oxford Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1167248). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-scranton"
+   ]
+  },
+  {
+   "file": "photos/psa-no-40-breaker-1173482.webp",
+   "caption": "\"Hazleton, Pa., No. 40 Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Raphael Tuck & Sons postcard, postmarked 1906-11-29. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173482). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-hazleton"
+   ]
+  },
+  {
+   "file": "photos/psa-colliery-no-40-1173486.webp",
+   "caption": "\"Hazleton, Pa., Colliery No. 40\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Rotograph Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173486). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-hazleton"
+   ]
+  },
+  {
+   "file": "photos/psa-hazle-mines-coal-breaker-1173488.webp",
+   "caption": "\"Hazleton, Pa., Hazle Mines Coal Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1915-08-20. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173488). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-hazleton"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-no-40-1173490.webp",
+   "caption": "\"Hazleton, Pa., Coal Breaker No. 40\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Valentine & Sons postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173490). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-hazleton"
+   ]
+  },
+  {
+   "file": "photos/psa-hazleton-shaft-colliery-1173494.webp",
+   "caption": "\"Hazleton, Pa., Hazleton Shaft Colliery\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Post Card Distributing Co. postcard, postmarked 1918-10-04. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173494). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-hazleton"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-mining-1173504.webp",
+   "caption": "\"Hazleton, Pa., Coal Mining\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "William Schwartz Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173504). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-hazleton"
+   ]
+  },
+  {
+   "file": "photos/psa-woodward-breaker-1173640.webp",
+   "caption": "\"Edward's Mill, Pa., Woodward Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "A. C. Bosselman & Co. postcard, postmarked 1907-10-07. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173640). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-edwardsville"
+   ]
+  },
+  {
+   "file": "photos/psa-number-5-breaker-1173674.webp",
+   "caption": "\"Nanticoke, Pa., Number 5 Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "The Fair Store postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173674). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-nanticoke"
+   ]
+  },
+  {
+   "file": "photos/psa-number-7-breaker-1173680.webp",
+   "caption": "\"Nanticoke, Pa., Number 7 Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Mebane Greeting Card Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173680). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-nanticoke"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-and-yards-1173710.webp",
+   "caption": "\"Pittston, Pa., Coal Breaker and Yards\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, postmarked 1907-03-09. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173710). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-pittston"
+   ]
+  },
+  {
+   "file": "photos/psa-centennial-celebration-old-baltimore-mine-openin-1173928.webp",
+   "caption": "\"Wilkes-Barre, Pa., Centennial Celebration, Old Baltimore Mine Opening\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Oscar J. Harvey postcard, postmarked 1906-05. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173928). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-pay-day-at-the-mines-1173930.webp",
+   "caption": "\"Wilkes-Barre, Pa., Pay Day at the Mines\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Wilkes-Barre News Agency postcard, postmarked 1933-05-15. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173930). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-centennial-celebration-old-baltimore-mine-openin-1173934.webp",
+   "caption": "\"Wilkes-Barre, Pa., Centennial Celebration, Old Baltimore Mine Opening\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Oscar J. Harvey postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173934). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-centennial-celebration-coal-breaker-1173936.webp",
+   "caption": "\"Wilkes-Barre, Pa., Centennial Celebration, Coal Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Jos. S. Coons & Co. postcard, postmarked 1908-08-07. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173936). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-shaft-and-coal-breaker-in-operation-1173938.webp",
+   "caption": "\"Wilkes-Barre, Pa., Shaft and Coal Breaker in Operation\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1912-08-15. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173938). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-tunnel-entrance-of-mines-0256-1173940.webp",
+   "caption": "\"Wilkes-Barre, Pa., Tunnel Entrance of Mines\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Jos. S. Coons postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173940). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-inside-view-of-mine-1173942.webp",
+   "caption": "\"Wilkes-Barre, Pa., Inside View of Mine\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1908-08-21. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173942). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-high-kicker-at-mine-1173944.webp",
+   "caption": "\"Wilkes-Barre, Pa., \"High Kicker\" at Mine\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Illustrated Post Card Co. postcard, postmarked 1907-07-27. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173944). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-tunnel-entrance-of-mines-0258-1173946.webp",
+   "caption": "\"Wilkes-Barre, Pa., Tunnel Entrance of Mines\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Illustrated Post Card Co. postcard, postmarked 1905-03-19. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173946). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-prospect-colliery-0263-1173950.webp",
+   "caption": "\"Wilkes-Barre, Pa., Prospect Colliery\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Rotograph Co. postcard, postmarked 1907-05-31. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173950). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-screen-room-maltby-breaker-1173952.webp",
+   "caption": "\"Wilkes-Barre, Pa., Screen Room, Maltby Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1908-02-04. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173952). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-colliery-1173956.webp",
+   "caption": "\"Wilkes-Barre, Pa., Colliery\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "W. J. Harris postcard, postmarked 1906-10-27. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173956). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-mine-1173958.webp",
+   "caption": "\"Wilkes-Barre, Pa., Coal Mine\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Illustrated Post Card Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173958). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-hollenback-breaker-no-2-1173960.webp",
+   "caption": "\"Wilkes-Barre, Pa., Hollenback Breaker No. 2\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Sabold-Herb Co. postcard, postmarked 1926-08-31. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173960). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-miner-s-lunch-1173962.webp",
+   "caption": "\"Wilkes-Barre, Pa., Miner's Lunch\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "J. Murray Jordan postcard, postmarked 1906-09-10. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173962). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-prospect-colliery-0265-1173964.webp",
+   "caption": "\"Wilkes-Barre, Pa., Prospect Colliery\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Rotograph Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173964). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-breaker-no-20-1173966.webp",
+   "caption": "\"Wilkes-Barre, Pa., Breaker No. 20\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Phillips & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173966). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-breaker-of-lehigh-and-wilkes-barre-coal-company-1173972.webp",
+   "caption": "\"Wilkes-Barre, Pa., Breaker of Lehigh and Wilkes-Barre Coal Company\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "J. Murray Jordan postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1173972). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-wilkes-barre"
+   ]
+  },
+  {
+   "file": "photos/psa-the-truesdale-coal-breaker-1174188.webp",
+   "caption": "\"Nanticoke, Pa., \"The Truesdale\" Coal Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "The Fair Store postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1174188). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-nanticoke"
+   ]
+  },
+  {
+   "file": "photos/psa-the-first-coal-opening-1174190.webp",
+   "caption": "\"Plymouth, Pa., The First Coal Opening\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "American News Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1174190). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-plymouth"
+   ]
+  },
+  {
+   "file": "photos/psa-injured-being-treated-in-mine-hospital-1185589.webp",
+   "caption": "\"Shamokin, Pa., Injured Being Treated in Mine Hospital\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Post Card Distributing Co. postcard, postmarked 1918-07-23. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185589). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-mine-cave-in-1185653.webp",
+   "caption": "\"Shamokin, Pa., Mine \"Cave In\"\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185653). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-picking-coal-from-culm-bank-1185661.webp",
+   "caption": "\"Shamokin, Pa., Picking Coal from Culm Bank\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, postmarked 1907-10-30. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185661). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-interior-of-breaker-boys-at-work-1185665.webp",
+   "caption": "\"Shamokin, Pa., Interior of Breaker, Boys at Work\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Graemar Hotel postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185665). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-setting-props-to-support-roof-of-mine-1185667.webp",
+   "caption": "\"Shamokin, Pa., Setting Props to Support Roof of Mine\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185667). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-digging-black-diamonds-1185669.webp",
+   "caption": "\"Shamokin, Pa., Digging Black Diamonds\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Graemar Hotel postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185669). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-inside-view-of-mine-1185671.webp",
+   "caption": "\"Shamokin, Pa., Inside View of Mine\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185671). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-mine-trolley-1185673.webp",
+   "caption": "\"Shamokin, Pa., Mine Trolley\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Illustrated Post Card Co. postcard, postmarked 1907-02-10. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185673). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-coming-out-of-the-mine-1185675.webp",
+   "caption": "\"Shamokin, Pa., Coming out of the Mine\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185675). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-digging-coal-from-a-creek-during-a-coal-strike-1185679.webp",
+   "caption": "\"Shamokin, Pa., Digging Coal from a Creek During a Coal Strike\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185679). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-high-kicker-1185695.webp",
+   "caption": "\"Shamokin, Pa., \"High Kicker\"\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "G. V. Millar & Co. postcard, postmarked 1912-08-26. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185695). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-valley-slope-1185697.webp",
+   "caption": "\"Shamokin, Pa., Valley Slope\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Graemar Hotel postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185697). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-happy-days-1185755.webp",
+   "caption": "\"Shamokin, Pa., \"Happy Days\"\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Graemar Hotel postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1185755). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shamokin"
+   ]
+  },
+  {
+   "file": "photos/psa-mahanoy-plane-1195557.webp",
+   "caption": "\"Ashland, Pa., Mahanoy Plane\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "P. H. Loeper postcard, postmarked 1910-07-02. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195557). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-mahanoy-plane"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-1195565.webp",
+   "caption": "\"Ashland, Pa., Coal Breaker\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195565). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-ashland"
+   ]
+  },
+  {
+   "file": "photos/psa-mine-tunnel-entrance-1195567.webp",
+   "caption": "\"Ashland, Pa., Mine Tunnel Entrance\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195567). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-ashland"
+   ]
+  },
+  {
+   "file": "photos/psa-breaker-boys-at-dinner-hour-1195569.webp",
+   "caption": "\"Ashland, Pa., Breaker Boys at Dinner Hour\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195569). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-ashland"
+   ]
+  },
+  {
+   "file": "photos/psa-vulcan-colliery-1195595.webp",
+   "caption": "\"Mahanoy City, Pa., Vulcan Colliery\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "F. M. Kirby & Co. postcard, postmarked 1912-09-09. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195595). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-mahanoy-city"
+   ]
+  },
+  {
+   "file": "photos/psa-view-of-park-place-breaker-1195601.webp",
+   "caption": "\"Mahanoy City, Pa., View of Park Place Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, postmarked 1906-08-10. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195601). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-mahanoy-city"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-colliery-1195615.webp",
+   "caption": "\"New Philadelphia, Pa., Coal Colliery\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Merrimack Post Card postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195615). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-new-philadelphia"
+   ]
+  },
+  {
+   "file": "photos/psa-schuylkill-county-breaker-1195635.webp",
+   "caption": "\"Schuylkill County, Breaker\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "The Rotograph Co. postcard, postmarked 1907-01-22. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195635). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": []
+  },
+  {
+   "file": "photos/psa-breaker-boys-and-miners-1195651.webp",
+   "caption": "\"Pottsville, Pa., Breaker Boys and Miners\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195651). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-pottsville"
+   ]
+  },
+  {
+   "file": "photos/psa-pay-day-at-the-colliery-1195659.webp",
+   "caption": "\"Pottsville, Pa., Pay Day at the Colliery\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195659). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-pottsville"
+   ]
+  },
+  {
+   "file": "photos/psa-mine-tunnel-entrance-1195661.webp",
+   "caption": "\"Pottsville, Pa., Mine Tunnel Entrance\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195661). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-pottsville"
+   ]
+  },
+  {
+   "file": "photos/psa-setting-props-to-support-roof-of-mine-1195675.webp",
+   "caption": "\"Pottsville, Pa., Setting Props to Support Roof of Mine\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "Postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195675). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-pottsville"
+   ]
+  },
+  {
+   "file": "photos/psa-mountain-slope-1195679.webp",
+   "caption": "\"Pottsville, Pa., Mountain Slope\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "George V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195679). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-pottsville"
+   ]
+  },
+  {
+   "file": "photos/psa-dumping-culm-1195823.webp",
+   "caption": "\"Tamaqua, Pa., Dumping Culm\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "G. V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195823). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-tamaqua"
+   ]
+  },
+  {
+   "file": "photos/psa-coal-breaker-no-5-1195825.webp",
+   "caption": "\"Tamaqua, Pa., Coal Breaker No. 5\" (postcard). The catalog date is the postmark, not when the photo was taken.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "The Schwab Mfg. Co. postcard, postmarked 1905-08-28. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195825). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-tamaqua"
+   ]
+  },
+  {
+   "file": "photos/psa-bringing-mules-out-of-the-mines-1195795.webp",
+   "caption": "\"Shenandoah, Pa., Bringing Mules Out of the Mines\" (postcard).",
+   "date": null,
+   "date_approximate": false,
+   "credit": "G. V. Millar & Co. postcard, undated. Postcard Collection, Pennsylvania State Archives (https://oa-psa.libnova.com/view/1195795). Commercial use requires permission from the Pennsylvania State Archives and may be subject to a fee.",
+   "license_status": "unknown",
+   "source": "psa-mg213",
+   "place_ids": [
+    "gnis-shenandoah"
+   ]
+  }
+ ]
 }
