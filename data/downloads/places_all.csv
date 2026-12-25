@@ -144,10 +144,10 @@ gnis-big-bass-lake,Big Bass Lake,village,,,41.25383,-75.47644,,
 gnis-big-boulder-ski-resort,Big Boulder Ski Resort,locale,,,41.05009,-75.60019,,
 gnis-big-creek,Big Creek,village,,,40.84565,-75.64797,,
 gnis-big-mine-run,Big Mine Run,village,,,40.78759,-76.31745,,
-big-mine-run-west-colliery,Big Mine Run Colliery (West),colliery,Schuylkill County,,40.78582,-76.31975,1853,1899
+big-mine-run-west-colliery,Big Mine Run Colliery (West),colliery,Schuylkill County,,40.7933,-76.3236,1853,1899
 gnis-big-mountain,Big Mountain,locale,,,40.77064,-76.53357,,
 gnis-big-mountain-2,Big Mountain,village,,,40.77064,-76.53357,,
-big-mountain-colliery,Big Mountain Colliery,colliery,Northumberland County,,40.77281,-76.53839,1837,1934
+big-mountain-colliery,Big Mountain Colliery,colliery,Northumberland County,,40.774,-76.5395,1837,1934
 gnis-big-pine-hill-view,Big Pine Hill View,locale,,,41.23592,-75.63602,,
 gnis-big-run,Big Run,village,,,40.57064,-76.74386,,
 gnis-biglin-shaft,Biglin Shaft,mine,,,41.41786,-75.63074,,
@@ -442,7 +442,7 @@ gnis-dalton,Dalton,village,,,41.53424,-75.73603,,
 gnis-dalton-post-office,Dalton Post Office,post office,,,41.53449,-75.7365,,
 gnis-damascus,Damascus,village,,,41.70314,-75.06822,,
 gnis-damascus-post-office,Damascus Post Office,post office,,,41.69816,-75.07918,,
-daniel-webster-colliery,Daniel Webster Colliery,colliery,Northumberland County,,40.7912,-76.5484,1864,1875
+daniel-webster-colliery,Daniel Webster Colliery,colliery,Northumberland County,,40.7906,-76.5481,1864,1875
 gnis-darbytown,Darbytown,village,,,41.61092,-75.06934,,
 gnis-dark-water,Dark Water,village,,,40.73537,-76.19966,,
 gnis-dauphin,Dauphin,village,,,40.36731,-76.93109,,
@@ -735,8 +735,8 @@ gilberton-colliery,Gilberton Colliery,colliery,Schuylkill County,,40.80243,-76.2
 gnis-gilberton-plant-station,Gilberton Plant Station,locale,,,40.77342,-76.40023,,
 gnis-ginther,Ginther,village,,,40.86036,-76.00271,,
 girard-breaker,Girard Breaker,breaker,Schuylkill County,,40.80285,-76.2651,1997,
-girard-colliery,Girard Colliery,colliery,Schuylkill County,,40.79013,-76.27488,1863,
-girard-mammoth-colliery,Girard Mammoth Colliery,colliery,Schuylkill County,,40.81425,-76.26504,1856,1943
+girard-colliery,Girard Colliery,colliery,Schuylkill County,,40.78992,-76.27404,1863,
+girard-mammoth-colliery,Girard Mammoth Colliery,colliery,Schuylkill County,,40.81246,-76.2655,1856,1943
 gnis-girard-manor,Girard Manor,village,,,40.86731,-76.10104,,
 gnis-girardville,Girardville,village,,,40.79148,-76.28356,,
 gnis-girardville-post-office,Girardville Post Office,post office,,,40.79159,-76.2886,,
@@ -793,7 +793,7 @@ gnis-green-point,Green Point,village,,,40.48092,-76.55163,,
 gnis-green-point-station,Green Point Station,locale,,,40.48842,-76.53496,,
 gnis-green-ridge,Green Ridge,village,,,40.95897,-76.00798,,
 gnis-green-ridge-2,Green Ridge,village,,,41.42591,-75.64519,,
-green-ridge-colliery,Green Ridge Colliery,colliery,Northumberland County,,40.7937,-76.4348,1854,1870
+green-ridge-colliery,Green Ridge Colliery,colliery,Northumberland County,,40.7937,-76.4339,1854,1870
 gnis-green-ridge-station,Green Ridge Station,locale,,,41.43341,-75.65436,,
 gnis-green-view,Green View,locale,,,40.96092,-76.00715,,
 gnis-greenback,Greenback,village,,,40.7812,-76.52218,,
@@ -1065,7 +1065,7 @@ gnis-keefers,Keefers,village,,,40.87536,-76.72135,,
 gnis-keen,Keen,village,,,41.59286,-75.37379,,
 gnis-keffers,Keffers,village,,,40.61259,-76.4644,,
 gnis-kehler,Kehler,village,,,40.69425,-76.52718,,
-kehley-run-colliery,Kehley Run Colliery,colliery,Schuylkill County,,40.82423,-76.19611,1864,1940
+kehley-run-colliery,Kehley Run Colliery,colliery,Schuylkill County,,40.82485,-76.19722,1864,1940
 gnis-kelayres,Kelayres,village,,,40.90092,-76.00354,,
 gnis-kelayres-post-office,Kelayres Post Office,post office,,,40.90098,-76.00376,,
 gnis-kent-gardens,Kent Gardens,village,,,40.29176,-76.78914,,
@@ -1229,7 +1229,7 @@ gnis-llewellyn,Llewellyn,village,,,40.67287,-76.27912,,
 gnis-llewellyn-corners,Llewellyn Corners,village,,,41.23258,-75.79547,,
 gnis-llewellyn-post-office,Llewellyn Post Office,post office,,,40.67207,-76.27817,,
 gnis-locust-gap,Locust Gap,village,,,40.77175,-76.44134,,
-locust-gap-colliery,Locust Gap Colliery,colliery,Northumberland County,,40.77183,-76.44321,1870,1955
+locust-gap-colliery,Locust Gap Colliery,colliery,Northumberland County,,40.7721,-76.4442,1870,1955
 gnis-locust-junction,Locust Junction,locale,,,40.95258,-75.98354,,
 gnis-locust-lane-acres,Locust Lane Acres,village,,,40.29342,-76.79469,,
 gnis-locust-lane-gardens,Locust Lane Gardens,village,,,40.2962,-76.78636,,
@@ -1242,7 +1242,7 @@ gnis-locustdale,Locustdale,village,,,40.77731,-76.37606,,
 locustdale-potts-colliery,Locustdale (Potts) Colliery,colliery,At the Schuylkill / Northumberland / Columbia County line,,40.78083,-76.37514,1857,1955
 gnis-locustdale-post-office,Locustdale Post Office,post office,,,40.77779,-76.37272,,
 gnis-lofty,Lofty,village,,,40.86842,-76.02965,,
-logan-colliery,Logan Colliery,colliery,Columbia County,,40.80137,-76.35846,1880,1930
+logan-colliery,Logan Colliery,colliery,Columbia County,,40.80068,-76.35807,1880,1930
 gnis-long-brook,Long Brook,village,,,41.37091,-76.48522,,
 gnis-long-lane-acres,Long Lane Acres,village,,,40.31009,-76.71636,,
 gnis-long-run,Long Run,village,,,40.85565,-75.69991,,
@@ -1299,7 +1299,7 @@ gnis-manville-shaft,Manville Shaft,mine,,,41.42536,-75.65547,,
 gnis-maple-grove,Maple Grove,village,,,41.17758,-76.38466,,
 gnis-maple-grove-2,Maple Grove,village,,,41.94536,-75.4199,,
 gnis-maple-hill,Maple Hill,village,,,40.81398,-76.17744,,
-maple-hill-colliery,Maple Hill Colliery,colliery,Schuylkill County,,40.81389,-76.17485,1888,1955
+maple-hill-colliery,Maple Hill Colliery,colliery,Schuylkill County,,40.81374,-76.17374,1888,1955
 gnis-maple-lake,Maple Lake,village,,,41.32619,-75.57324,,
 gnis-maple-summit,Maple Summit,village,,,41.55952,-76.77607,,
 gnis-maplewood,Maplewood,village,,,41.43175,-75.43657,,
@@ -1329,7 +1329,7 @@ gnis-matterstown,Matterstown,village,,,40.57258,-76.84747,,
 gnis-maxwell-drift,Maxwell Drift,mine,,,41.28619,-75.82325,,
 gnis-mayfair,Mayfair,village,,,40.85036,-76.63024,,
 gnis-mayfield,Mayfield,village,,,41.53814,-75.53602,,
-maysville-colliery,Maysville Colliery,colliery,Northumberland County,,40.785,-76.50555,1874,1966
+maysville-colliery,Maysville Colliery,colliery,Northumberland County,,40.786,-76.5065,1874,1966
 gnis-mcadoo,McAdoo,village,,,40.91009,-75.99132,,
 gnis-mcadoo-heights,McAdoo Heights,village,,,40.89175,-75.99493,,
 gnis-mcadoo-post-office,McAdoo Post Office,post office,,,40.90214,-75.99582,,
@@ -1411,7 +1411,7 @@ gnis-monarch-court,Monarch Court,locale,,,41.24917,-75.87889,,
 monitor-colliery,Monitor Colliery,colliery,Northumberland County,,40.7719,-76.4294,1869,1899
 gnis-monroe-valley-golf-course,Monroe Valley Golf Course,locale,,,40.47342,-76.48635,,
 gnis-montage-ski-area,Montage Ski Area,locale,,,41.35841,-75.67019,,
-montana-colliery,Montana Colliery,colliery,Columbia County,,40.81877,-76.3411,1879,1883
+montana-colliery,Montana Colliery,colliery,Columbia County,,40.8176,-76.3412,1879,1883
 gnis-montandon,Montandon,village,,,40.96536,-76.8508,,
 gnis-montandon-post-office,Montandon Post Office,post office,,,40.9664,-76.8576,,
 gnis-montdale,Montdale,village,,,41.53397,-75.60963,,
@@ -1598,7 +1598,7 @@ gnis-outwood,Outwood,village,,,40.54426,-76.47607,,
 gnis-overbrook-gun-club,Overbrook Gun Club,locale,,,41.31952,-75.95964,,
 gnis-overlook,Overlook,village,,,40.82009,-76.57496,,
 gnis-oxford-shaft,Oxford Shaft,mine,,,41.40841,-75.67908,,
-packer-no-4-colliery,Packer No. 4 Colliery,colliery,Schuylkill County,,40.81406,-76.229,1875,1933
+packer-no-4-colliery,Packer No. 4 Colliery,colliery,Schuylkill County,,40.81387,-76.22977,1875,1933
 gnis-packerton,Packerton,village,,,40.85509,-75.71908,,
 gnis-packerton-junction,Packerton Junction,village,,,40.86342,-75.72102,,
 gnis-painter-den-club,Painter Den Club,locale,,,41.38758,-76.368,,
@@ -1688,7 +1688,7 @@ gnis-plains,Plains,village,,,41.27536,-75.8502,,
 gnis-plains-post-office,Plains Post Office,post office,,,41.28041,-75.85626,,
 gnis-plainsville,Plainsville,village,,,41.29036,-75.84964,,
 gnis-plainville,Plainville,village,,,40.26593,-76.57525,,
-plank-ridge-colliery,Plank Ridge Colliery,colliery,Schuylkill County,,40.82037,-76.19596,1860,1884
+plank-ridge-colliery,Plank Ridge Colliery,colliery,Schuylkill County,,40.8198,-76.19517,1860,1884
 gnis-plaza-422-mall,Plaza 422 Mall,locale,,,40.33981,-76.42496,,
 gnis-plaza-500,Plaza 500,locale,,,41.40564,-75.64658,,
 gnis-pleasant-corners,Pleasant Corners,locale,,,40.81065,-75.77936,,
@@ -2034,7 +2034,7 @@ gnis-stairville,Stairville,village,,,41.13119,-76.01187,,
 gnis-stalker,Stalker,village,,,41.8262,-75.12045,,
 gnis-stanfordville,Stanfordville,village,,,41.95702,-75.82936,,
 gnis-stanhope,Stanhope,village,,,40.53481,-76.3519,,
-stanton-colliery,Stanton Colliery,colliery,Schuylkill County,,40.79785,-76.23084,1870,1916
+stanton-colliery,Stanton Colliery,colliery,Schuylkill County,,40.79674,-76.23081,1870,1916
 gnis-stanton-corner,Stanton Corner,village,,,41.62564,-75.11489,,
 gnis-stanton-station,Stanton Station,locale,,,41.37563,-75.79742,,
 gnis-starks,Starks,village,,,41.34869,-75.73547,,
@@ -2057,7 +2057,7 @@ gnis-stemlersville,Stemlersville,village,,,40.84731,-75.60796,,
 gnis-stephen-heights,Stephen Heights,village,,,41.34175,-75.51213,,
 gnis-sterenouville,Sterenouville,locale,,,41.16092,-76.50384,,
 gnis-sterling,Sterling,village,,,41.3412,-75.3899,,
-sterling-colliery,Sterling Colliery,colliery,Northumberland County,,40.77214,-76.56594,1876,1933
+sterling-colliery,Sterling Colliery,colliery,Northumberland County,,40.7722,-76.5652,1876,1933
 gnis-sterling-post-office,Sterling Post Office,post office,,,41.34308,-75.38954,,
 gnis-stevens-point,Stevens Point,village,,,41.96008,-75.52324,,
 gnis-stewarts,Stewarts,locale,,,40.88148,-75.94965,,
@@ -2335,7 +2335,7 @@ gnis-wilkes-barre-filtration-plant,Wilkes Barre Filtration Plant,locale,,,41.298
 gnis-wilkes-barre-post-office,Wilkes Barre Post Office,post office,,,41.24,-75.89129,,
 gnis-wilkes-barre,Wilkes-Barre,village,,,41.24591,-75.88131,,
 gnis-wilkes-barre-golf-course,Wilkes-Barre Golf Course,locale,,,41.1798,-75.73797,,
-william-penn-colliery,William Penn Colliery,colliery,Schuylkill County,,40.81008,-76.22809,1864,
+william-penn-colliery,William Penn Colliery,colliery,Schuylkill County,,40.80656,-76.22605,1864,
 gnis-williams-corner,Williams Corner,village,,,41.85897,-75.8313,,
 gnis-williams-valley-junction,Williams Valley Junction,village,,,40.59703,-76.56274,,
 gnis-williamstown,Williamstown,village,,,40.58009,-76.61774,,
