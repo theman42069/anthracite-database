@@ -3,7 +3,7 @@
 A standalone site and SQLite database of what has been gathered about Pennsylvania's
 anthracite collieries: places and their other names, railroads, photos, memorial
 records and sources. A companion to the
-[Anthracite Collieries of Pennsylvania](https://theman42069.github.io/anthracite-collieries/) map.
+[Anthracite Collieries of Pennsylvania](https://anthracite-history.github.io/anthracite-collieries/) map.
 
 Rules: every place, photo, railroad and death record cites a source; unknown values
 are NULL; coordinates and dates are never guessed (estimated years are flagged).
