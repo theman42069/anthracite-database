@@ -1,0 +1,151 @@
+{
+ "about": "Kept in the database only, at the owner's request (December 26, 2026). db/import_existing.py adds these to what it reads from the map project.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.5741,
+     40.7765
+    ]
+   },
+   "properties": {
+    "id": "north-line-breaker",
+    "name": "North Line Breaker",
+    "type": "breaker",
+    "other_names": [
+     "North Line Colliery"
+    ],
+    "operators": [
+     "North Line Coal Company",
+     "Steam Coals, Inc."
+    ],
+    "operator": "North Line Coal Company; Steam Coals, Inc. (listed as breaker operator in the 1959 and 1963–1966 state reports)",
+    "status_tags": [],
+    "field": "Western Middle",
+    "county": "Northumberland County",
+    "nearest_town": "Shamokin",
+    "photos": [],
+    "years_active": "c. 1940 – at least 1966",
+    "year_opened": 1940,
+    "year_closed": null,
+    "opened_estimated": true,
+    "opened_estimate_note": "The charter application of January 1940 says the breaker was still to be built; the 1965 fire story dates the plant from 1939.",
+    "status": "Burned June 26, 1965; a North Line Breaker is still listed as working in 1966. Rebuilding and closing year not confirmed",
+    "history": "The North Line Coal Company applied for its charter in January 1940. The applicants were the brothers Joseph and Edward Shingara and Charles Schmidt. They had leased Reading land called the \"Last Chance,\" southwest of the old Neilson Colliery, and planned a 700-ton breaker with sidings on the Reading's Bear Valley branch. On Saturday, June 26, 1965, fire destroyed the breaker, with a loss of $250,000. Frederick E. Lark was then president, and the plant handled 1,000 tons a day with 42 men. The owners said they would rebuild. The state mine reports still list a North Line Breaker run by Steam Coals, Inc.: 246 days worked with 8 men in 1965, and 136 days with 6 men in 1966. It is not listed as a breaker in the 1967 to 1970 reports. Whether a new building was put up is not confirmed.",
+    "confidence": "Good for the 1940 charter and the 1965 fire (Shamokin News-Dispatch at the time) and for the 1965–1966 listings (state mine reports). The closing year is not established.",
+    "sources": [
+     {
+      "title": "Shamokin News-Dispatch, January 5, 1940, p. 1 (North Line Coal Company charter)",
+      "url": "https://www.newspapers.com/image/355578962/"
+     },
+     {
+      "title": "Shamokin News-Dispatch, June 28, 1965, p. 1 (North Line breaker fire)",
+      "url": "https://www.newspapers.com/image/355568056/"
+     },
+     {
+      "title": "Shamokin News-Dispatch, June 28, 1965, p. 7 (North Line breaker fire, continued)",
+      "url": "https://www.newspapers.com/image/355568171/"
+     },
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1959",
+      "url": "https://www.northernfield.info/Documents/doc01/1959.pdf"
+     },
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1965",
+      "url": "https://www.northernfield.info/Documents/doc01/1965.pdf"
+     },
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1966",
+      "url": "https://www.northernfield.info/Documents/doc01/1966.pdf"
+     }
+    ],
+    "location_note": "Pin is on the coal plant seen on the June 8, 1959 aerial photograph (PennPilot, frame AQO-2W-192), matched to today's imagery. Accuracy about 50 m. No map labels it; it was chosen because it fits the newspaper descriptions. Not field-verified."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.6134,
+     40.7946
+    ]
+   },
+   "properties": {
+    "id": "lower-region-breaker",
+    "name": "Lower Region Breaker",
+    "type": "breaker",
+    "other_names": [
+     "Lower Region Colliery",
+     "Lower Region Washery"
+    ],
+    "operators": [
+     "Modes Foieri",
+     "Lower Region Colliery, Inc."
+    ],
+    "operator": "Modes Foieri, of Trevorton (at the 1962 fire); Lower Region Colliery, Inc. (listed 1968–1970)",
+    "status_tags": [],
+    "field": "Western Middle",
+    "county": "Northumberland County",
+    "nearest_town": "Shamokin",
+    "photos": [],
+    "years_active": "c. 1942 – at least 1970",
+    "year_opened": 1942,
+    "year_closed": null,
+    "opened_estimated": true,
+    "opened_estimate_note": "The February 1962 fire story says the breaker had run during the past 20 years.",
+    "status": "Breaker burned February 21, 1962; a washery is listed from 1963 through 1970. Closing year not found",
+    "history": "The Lower Region breaker stood about 1,000 feet north of the Trevorton Road on the Reading line, midway between Trevorton and Shamokin. It cleaned coal from about ten independent mines and employed eight men. It burned on the evening of Wednesday, February 21, 1962, when it was owned by Modes Foieri of Trevorton and had been running for about 20 years. The loss was put at about $50,000, with close to 900 tons of coal, and a short circuit was blamed. A 1964 story gives the loss as $40,000. The state mine reports then list a Lower Region Washery on Trevorton Road from 1963 through 1970, with 300 days worked and 5 men in 1966. Leonard Chapleski of Ranshaw is named for it from 1966. The closing year was not found.",
+    "confidence": "Good for the 1962 fire (Shamokin News-Dispatch and Sunbury Daily Item the next day) and for the 1963–1970 washery listings (state mine reports).",
+    "sources": [
+     {
+      "title": "Shamokin News-Dispatch, February 22, 1962, pp. 1 and 12 (Lower Region breaker fire)",
+      "url": "https://www.newspapers.com/image/355596249/"
+     },
+     "The Daily Item (Sunbury), February 22, 1962, p. 1 (Lower Region breaker fire)",
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1963",
+      "url": "https://www.northernfield.info/Documents/doc01/1963.pdf"
+     },
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1966",
+      "url": "https://www.northernfield.info/Documents/doc01/1966.pdf"
+     },
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1968",
+      "url": "https://www.northernfield.info/Documents/doc01/1968.pdf"
+     },
+     {
+      "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1970",
+      "url": "https://www.northernfield.info/Documents/doc01/1970.pdf"
+     }
+    ],
+    "location_note": "Pin is on the coal plant seen on the June 8, 1959 aerial photograph (PennPilot, frame AQO-3W-38), matched to today's imagery. Accuracy about 50 m. No map labels it; it was chosen because it fits the newspaper descriptions. Not field-verified."
+   }
+  }
+ ],
+ "additions": [
+  {
+   "id": "buck-ridge-colliery",
+   "history": "A later breaker stood on what appears to be the same ground. The Shamokin News-Dispatch of February 22, 1964, puts it at the former Irish Brothers Colliery, a name the Mount Carmel Item used for Buck Ridge in 1929. It was a separate, newer building, because the Irish Brothers breaker had been dismantled years before 1948. In early 1959 it was the Ranshaw Apex breaker, and on April 15, 1959, it became the Thomas breaker, owned by Warren H. and George Thomas of Shamokin. The three-story frame breaker was destroyed by fire late on Friday, February 21, 1964, with a loss of $80,000. The match to the Buck Ridge site is strong but not certain.",
+   "sources": [
+    {
+     "title": "Shamokin News-Dispatch, February 22, 1964, pp. 1 and 3 (Thomas breaker fire, Ranshaw)",
+     "url": "https://www.newspapers.com/image/355572475/"
+    },
+    "Mount Carmel Item, February 16, 1929, p. 1 (Irish Brothers' mine operations at Buck Ridge)",
+    "Shamokin News-Dispatch, August 6, 1948, p. 1 (Irish Brothers breaker dismantled years ago)",
+    {
+     "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1959",
+     "url": "https://www.northernfield.info/Documents/doc01/1959.pdf"
+    },
+    {
+     "title": "Pennsylvania Department of Mines and Mineral Industries, Annual Report, Anthracite Division, 1964",
+     "url": "https://www.northernfield.info/Documents/doc01/1964.pdf"
+    }
+   ]
+  }
+ ]
+}

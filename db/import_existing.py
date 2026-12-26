@@ -5,6 +5,7 @@
 
 Reads, without changing them:
   ../anthracite-collieries/data/collieries.geojson   collieries, names, sources, photos, related places
+  tools/database_only.json                           entries kept in this database but not on the map
   ../anthracite-collieries/data/memorial.json        deaths and unnamed deaths
   ../anthracite-railroads/data/railroads.json        railroad companies
   ../anthracite-railroads/data/lines.geojson         which railroad served which colliery
@@ -88,8 +89,28 @@ class Sources:
 
 
 # ------------------------------------------------------------ collieries
-def import_collieries(conn, src):
+def colliery_features():
+    """The map's collieries, plus tools/database_only.json (entries and extra history kept off the map)."""
     features = load(COLLIERIES / "collieries.geojson")["features"]
+    path = SITE_ROOT / "tools" / "database_only.json"
+    if not path.exists():
+        return features
+    extra = load(path)
+    by_id = {f["properties"]["id"]: f["properties"] for f in features}
+    for f in extra["features"]:
+        if f["properties"]["id"] in by_id:      # since added to the map, whose version wins
+            print(f"note: {f['properties']['id']} is on the map now; database_only.json entry ignored")
+        else:
+            features.append(f)
+    for a in extra["additions"]:
+        p = by_id[a["id"]]
+        p["history"] = f"{p.get('history') or ''} {a['history']}".strip()
+        p["sources"] = (p.get("sources") or []) + a["sources"]
+    return features
+
+
+def import_collieries(conn, src):
+    features = colliery_features()
     photo_count = 0
     relations = []
     for f in features:
@@ -267,7 +288,7 @@ def import_companies(conn, src):
     """Operators named in the colliery records, linked to each colliery with the record's own words,
     plus the cited facts in tools/company_facts.json."""
     from collections import Counter, defaultdict
-    features = load(COLLIERIES / "collieries.geojson")["features"]
+    features = colliery_features()
     variants, notes = defaultdict(Counter), {}
     for f in features:
         for o in f["properties"].get("operators") or []:

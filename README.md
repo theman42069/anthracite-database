@@ -45,6 +45,7 @@ All scripts are Python 3 standard library only.
 - `../anthracite-collieries/data/collieries.geojson` and `memorial.json`
 - `../anthracite-railroads/data/railroads.json` and `lines.geojson`
 - `../colliery-research-map/data/places.json` (GNIS places)
+- `tools/database_only.json`: entries and extra history kept in this database but not on the map
 
 `--replace` starts from an empty database, so rows added only through CSV or
 `scan_photos.py` are lost. Re-run those afterwards, or make the change in the
