@@ -1,4 +1,5 @@
 ﻿id,name,type,county,municipality,nearest_town,opened_year,closed_year,latitude,longitude,coordinate_confidence,status
+as-wolf-colliery,A. S. Wolf Colliery,colliery,Northumberland County,,Locust Gap,1863,1873,40.7705,-76.4398,approximate,Abandoned in 1873
 alaska-colliery,Alaska Colliery,colliery,Northumberland County,,Mount Carmel (village of Alaska / Mount Carmel Junction),1874,1954,40.78119,-76.43919,approximate,Colliery structures demolished; site strip-mined; village of Alaska gone by October 1969
 bancroft-pioneer-colliery,Bancroft Colliery (Pioneer Colliery),colliery,Schuylkill County,,Ashland,1853,1931,40.77842,-76.33985,approximate,Closed c. 1929 (per Coal Castles of Schuylkill County index) or 1931 (per other sources); coal banks removed in the 1940s; the Pioneer Tunnel portion reopened as a tourist show mine in 1962 and still operates
 banks-colliery,Banks & Co. Colliery,colliery,Schuylkill County,,South side of Shenandoah,,,40.80954,-76.20212,approximate,Gone
@@ -15,14 +16,14 @@ black-creek-breaker,Black Creek Breaker,breaker,Northumberland County,,West Came
 blaschak-breaker,Blaschak Breaker,breaker,Schuylkill County,,"St. Nicholas, Mahanoy Township",1955,,40.80606,-76.17305,approximate,Standing and working: photographed loading coal trucks in March 2025.
 boston-run-colliery,Boston Run Colliery,colliery,Schuylkill County,,"Boston Run, east of Gilberton (south side of Mahanoy Creek)",1863,1928,40.79867,-76.19012,approximate,"Mining stopped May 14, 1928; pumping stopped March 16, 1939; breaker abandoned in 1921 and later razed"
 brady-colliery,Brady Colliery,colliery,Northumberland County,,Excelsior,1863,1881,40.7803,-76.5131,approximate,Abandoned; the breaker burned and was not shown rebuilt on the state's 1880s survey
-buck-mountain-colliery,Buck Mountain Colliery,colliery,Schuylkill County,,"Buck Mountain, east of Mahanoy City",1884,,40.8138,-76.1015,approximate,Breaker still standing in September 1938; gone now
+buck-mountain-colliery,Buck Mountain Colliery,colliery,Schuylkill County,,"Buck Mountain, east of Mahanoy City",1884,1938,40.8138,-76.1015,approximate,Breaker still standing in September 1938; gone now
 buck-ridge-colliery,Buck Ridge Colliery,colliery,Northumberland County,,Ranshaw,1864,1932,40.78722,-76.52387,approximate,Wound down by Junior Coal Co. in 1931–32; deteriorating breaker and mine ruins remain at the edge of Ranshaw
 burnside-colliery,Burnside Colliery,colliery,Northumberland County,,"Shamokin (Coal Township), about 2.5 miles south, on the Big Mountain Improvement Company tract",1863,1933,40.76893,-76.56236,approximate,"Abandoned; pumping suspended March 26, 1933, drainage diverted to the Big Mountain Colliery shaft pump 1933–1935"
 calvin-lenig-breaker,Calvin V. Lenig Coal Preparation Plant,breaker,Northumberland County,,Little Mahanoy Township,,,40.75705,-76.75937,approximate,Standing in the 2024 aerial. The state listed its preparation plant permit as active in October 2026; whether it is running day to day has not been checked.
 cambrian-colliery,Cambrian Colliery,colliery,Columbia County,,"Germantown, west of Ashland",,1874,40.7842,-76.363,approximate,Shut and stripped of machinery in 1874
-cambridge-colliery,Cambridge Colliery,colliery,Schuylkill County,,South side of Shenandoah,1875,,40.81039,-76.20194,approximate,Gone
+cambridge-colliery,Cambridge Colliery,colliery,Schuylkill County,,South side of Shenandoah,1875,1920,40.81039,-76.20194,approximate,Gone
 carbon-run-colliery,Carbon Run Colliery,colliery,Northumberland County,,"South-west side of Shamokin, along Carbon Run",,,40.77703,-76.5719,approximate,Gone
-centennial-colliery,Centennial Colliery,colliery,Schuylkill County,,South-west side of Shenandoah,1875,,40.81426,-76.20443,approximate,Gone
+centennial-colliery,Centennial Colliery,colliery,Schuylkill County,,South-west side of Shenandoah,1875,1881,40.81426,-76.20443,approximate,Gone
 centralia-colliery,Centralia Colliery,colliery,Columbia County,,"Centralia, eastern edge of town",1857,1962,40.80799,-76.33657,approximate,"Closed 1962 when Coates Coal Co. ended operations; a small amount of coal was remined from the culm dump by George Racho in 1960 and processed at the Diamond Breaker. This colliery is unrelated to the Centralia mine fire, which began in 1962 at the borough's landfill/strip-mine pit, not at this colliery."
 clinton-colliery,Clinton Colliery,colliery,Northumberland County,,South side of Shamokin,1870,1873,40.7844,-76.5484,approximate,Gone
 coal-mountain-colliery,Coal Mountain Colliery,colliery,Northumberland County,,Mount Carmel,1855,1872,40.7976,-76.4221,approximate,Abandoned; marked so on the state's 1886 survey
@@ -32,17 +33,18 @@ colorado-colliery,Colorado Colliery,colliery,Schuylkill County,,"East of Girardv
 continental-colliery,Continental Colliery,colliery,Columbia County,,"Centralia, about a mile east of town",1863,1954,40.80694,-76.31708,approximate,Underground mine closed 1954; reserves strip-mined until 1966; plant gone
 continental-colliery-shamokin,Continental Colliery (Shamokin),colliery,Northumberland County,,"East of Shamokin, near Excelsior",,,40.7736,-76.508,approximate,Gone
 copley-colliery,Copley Colliery,colliery,Schuylkill County,,"Bowmans, north of Mahanoy City",1862,1897,40.82703,-76.13608,approximate,Deep mine abandoned and flooded in May 1897; shaft filled in 2015; breaker gone
-cuyler-colliery,Cuyler Colliery,colliery,Schuylkill County,,"Raven Run, north of Girardville",1865,,40.81327,-76.26654,approximate,Breaker no longer standing
+cuyler-colliery,Cuyler Colliery,colliery,Schuylkill County,,"Raven Run, north of Girardville",1865,1894,40.81327,-76.26654,approximate,Breaker no longer standing
 daniel-webster-colliery,Daniel Webster Colliery,colliery,Northumberland County,,Shamokin,1864,1875,40.7906,-76.5481,approximate,Abandoned
 derringer-colliery,Derringer Colliery,colliery,Luzerne County,,"Derringer, north of Weston",1880,1955,40.951,-76.143,approximate,Breaker gone; foundations and a shop building were still there in March 2026
 draper-colliery,Draper Colliery,colliery,Schuylkill County,,Gilberton (south side of Mahanoy Creek),1860,1926,40.79553,-76.21432,approximate,Breaker no longer standing
+eagle-colliery,Eagle Colliery,colliery,Columbia County,,"Centralia, at the head of the Big Mine Run planes",1863,1874,40.7995,-76.3209,approximate,Closed in the early 1870s; the closing date was not found
 east-bear-ridge-colliery,East Bear Ridge Colliery,colliery,Schuylkill County,,"Mahanoy Plane (north side of Mahanoy Creek), West Mahanoy Township",1863,1941,40.79595,-76.23747,approximate,Breaker gone; site is woods beside the railroad east of Mahanoy Plane village
 ellangowan-colliery,Ellangowan Colliery,colliery,Schuylkill County,,"Ellangowan (Ellen Gowan), between Shenandoah and Mahanoy City",1860,1936,40.81835,-76.17392,approximate,Breaker gone
 elmwood-colliery,Elmwood Colliery,colliery,Schuylkill County,,West end of Mahanoy City (Foundry Row),1871,1896,40.81176,-76.1523,approximate,Breaker abandoned in late 1896; the workings were mined through Tunnel Ridge after that
 enterprise-colliery,Enterprise Colliery,colliery,Northumberland County,,"Excelsior (Coal Township), on Weikel's Run two miles west of Locust Gap",1864,1935,40.76956,-76.48828,approximate,Breaker demolished
-enterprise-colliery-ashland,Enterprise Colliery (Ashland),colliery,Schuylkill County,,North side of Ashland,1872,,40.7879,-76.332,approximate,Gone
+enterprise-colliery-ashland,Enterprise Colliery (Ashland),colliery,Schuylkill County,,North side of Ashland,1872,1881,40.7879,-76.332,approximate,Gone
 eureka-colliery-gilberton,Eureka Colliery (Gilberton),colliery,Schuylkill County,,North of Gilberton,,,40.8061,-76.2027,approximate,Gone
-eureka-colliery-shamokin,Eureka Colliery (Shamokin),colliery,Northumberland County,,"Carbon Run, south-west side of Shamokin",1878,,40.7794,-76.5678,approximate,Gone
+eureka-colliery-shamokin,Eureka Colliery (Shamokin),colliery,Northumberland County,,"Carbon Run, south-west side of Shamokin",1878,1889,40.7794,-76.5678,approximate,Gone
 excelsior-corbin-collieries,Excelsior and Corbin Collieries,colliery,Northumberland County,,Excelsior,1864,1930,40.777,-76.5013,approximate,Abandoned
 frank-gowen-colliery,Frank Gowen Colliery (No. 1),colliery,Northumberland County,,Shamokin,1869,1872,40.7834,-76.552,approximate,Abandoned
 franklin-colliery-gordon,Franklin Colliery (Brenzel's Tunnel),colliery,Schuylkill County,,West of Locustdale,,,40.7655,-76.3993,approximate,Gone
@@ -52,7 +54,7 @@ garfield-colliery,Garfield Colliery,colliery,Northumberland County,,"East of Sha
 george-fales-colliery,George Fales Colliery,colliery,Northumberland County,,Shamokin (Bear Valley),1870,1882,40.7707,-76.5813,approximate,Abandoned
 gilberton-colliery,Gilberton Colliery,colliery,Schuylkill County,,Gilberton (north side of Mahanoy Creek),1862,1938,40.80243,-76.20742,approximate,Breaker no longer standing
 girard-breaker,Girard Breaker,breaker,Schuylkill County,,"Girardville, Butler Township",1997,,40.80285,-76.2651,approximate,Standing: photographed in March 2026. The state listed its preparation plant permit as active in October 2026.
-girard-colliery,Girard Colliery,colliery,Schuylkill County,,Girardville (south side of Mahanoy Creek),1863,,40.78992,-76.27404,approximate,Breaker no longer standing
+girard-colliery,Girard Colliery,colliery,Schuylkill County,,Girardville (south side of Mahanoy Creek),1863,1928,40.78992,-76.27404,approximate,Breaker no longer standing
 girard-mammoth-colliery,Girard Mammoth Colliery,colliery,Schuylkill County,,"Raven Run, north of Girardville",1856,1943,40.81246,-76.2655,approximate,Breaker no longer standing
 glen-burn-colliery,Glen Burn Colliery,colliery,Northumberland County,,Shamokin / Coal Township,1836,1970,40.79386,-76.5641,approximate,"Breaker razed (1986 per one source, 2000 per another — unresolved); large culm bank remains along PA Route 61, leased to Reading Anthracite Co. for reprocessing"
 glen-burn-no-1-slope,Glen Burn No. 1 Slope (Mine Tour),shaft,Northumberland County,,"Shamokin / Coal Township, along Route 61",,1970,40.79382,-76.56348,approximate,Surface plant demolished; no visible opening. The restored tour mantrip is on display at the Anthracite Outdoor Adventure Area (AOAA) in Coal Township.
@@ -64,15 +66,16 @@ greenough-colliery,Greenough Colliery,colliery,Northumberland County,,Marion Hei
 hammond-colliery,Hammond Colliery,colliery,Schuylkill County,,"Butler Township, on Raven Run north-east of Girardville",1861,1940,40.80482,-76.26703,approximate,Breaker no longer standing
 hartford-colliery,Hartford Colliery,colliery,Schuylkill County,,"Mahanoy City, south of the 600 block of East Mahanoy Street",1859,1884,40.81174,-76.13424,approximate,Abandoned in 1884; breaker gone
 hazel-dell-colliery,Hazel Dell Colliery,colliery,Columbia County,,"Centralia, south-east edge of town",1860,1890,40.80327,-76.33297,approximate,Breaker demolished in 1889; site later strip-mined
-helfenstein-colliery,Helfenstein Colliery,colliery,Northumberland County,,"Helfenstein, south of Locust Gap",1870,,40.7539,-76.4462,approximate,Gone
+helfenstein-colliery,Helfenstein Colliery,colliery,Northumberland County,,"Helfenstein, south of Locust Gap",1870,1882,40.7539,-76.4462,approximate,Gone
 henry-clay-colliery,Henry Clay Colliery,colliery,Northumberland County,,"Shamokin (Coal Township), just south of Shamokin",1849,1933,40.77817,-76.548,approximate,"Rebuilt breaker ran Nov 22, 1886 – 1932; mine pumping stopped and colliery abandoned November 1933; breaker dismantled 1939"
 hickory-ridge-colliery,Hickory Ridge Colliery,colliery,Northumberland County,,"Between Shamokin and Kulpmont (Coal Township), by the patch village of Sagon",1869,1945,40.80518,-76.49203,approximate,Breaker shown as abandoned on later company maps
 hickory-swamp-colliery,Hickory Swamp Colliery,colliery,Northumberland County,,"Coal Run, east of Shamokin (Coal Township)",1868,1928,40.80067,-76.51351,approximate,Abandoned with Luke Fidler in December 1928; the slope was reopened by local miners about 1935
-hillside-colliery,Hillside Colliery,colliery,Schuylkill County,,East side of Mahanoy City,1868,,40.8166,-76.132,approximate,Gone
+hillside-colliery,Hillside Colliery,colliery,Schuylkill County,,East side of Mahanoy City,1868,1872,40.8166,-76.132,approximate,Gone
 humboldt-colliery,Humboldt Colliery,colliery,Luzerne County,,"Humboldt, west of Hazleton",,1893,40.9316,-76.0683,approximate,"Abandoned May 22, 1893; the ground was mined again from the 1950s"
 indian-ridge-colliery,Indian Ridge Colliery,colliery,Schuylkill County,,"East end of Shenandoah, between Lloyd Street extended and Centre Street",1870,1932,40.82218,-76.19094,approximate,Breaker no longer standing
+katherine-colliery,Katherine Colliery,colliery,Northumberland County,,"Dunkelbergers, west of Trevorton",1906,1970,40.7677,-76.7382,approximate,Closed. Last found in the 1970 state report; what became of the 1909 breaker was not found
 kehley-run-colliery,Kehley Run Colliery,colliery,Schuylkill County,,North side of Shenandoah,1864,1940,40.82485,-76.19722,approximate,Breaker no longer standing
-keystone-colliery,Keystone Colliery,colliery,Schuylkill County,,"Locustdale, west of Ashland",1862,,40.7731,-76.3716,approximate,Gone
+keystone-colliery,Keystone Colliery,colliery,Schuylkill County,,"Locustdale, west of Ashland",1862,1895,40.7731,-76.3716,approximate,Gone
 knickerbocker-colliery,Knickerbocker Colliery,colliery,Schuylkill County,,"Yatesville (formerly Fowler's), northwest of Mahanoy City",1861,1953,40.82395,-76.16933,approximate,Breaker burned in November 1909; the colliery name ended in 1953
 kohinoor-colliery,Kohinoor Colliery,colliery,Schuylkill County,,West end of Shenandoah,1868,1900,40.81945,-76.21131,approximate,Breaker no longer standing
 lambert-colliery,Lambert Colliery,colliery,Northumberland County,,Shamokin,1854,1875,40.7929,-76.532,approximate,Abandoned
@@ -80,12 +83,12 @@ laurel-ridge-colliery,Laurel Ridge Colliery,colliery,Schuylkill County,,Between 
 lawrence-colliery,Lawrence Colliery,colliery,Schuylkill County,,Mahanoy Plane (south side of Mahanoy Creek),1868,1904,40.79263,-76.23587,approximate,Breaker no longer standing
 lenig-kosmer-breaker,Lenig & Kosmer Coal Washery,breaker,Northumberland County,,West Cameron Township,,,40.74758,-76.7018,approximate,Standing in the 2024 aerial. The state listed its preparation plant permit as active in October 2026; whether it is running day to day has not been checked.
 locust-gap-colliery,Locust Gap Colliery,colliery,Northumberland County,,Locust Gap (Mount Carmel Township),1870,1955,40.7721,-76.4442,approximate,Former Philadelphia & Reading colliery in the Locust Gap water gap; later fed the Locust Summit Central Breaker
-locust-run-colliery,Locust Run Colliery,colliery,Columbia County,,Between Centralia and Ashland,1854,,40.7895,-76.3435,approximate,Gone
+locust-run-colliery,Locust Run Colliery,colliery,Columbia County,,Between Centralia and Ashland,1854,1888,40.7895,-76.3435,approximate,Gone
 locust-spring-colliery,Locust Spring Colliery,colliery,Northumberland County,,Locust Gap,1862,1955,40.76598,-76.44483,approximate,Original breaker replaced in 1890 by the New Locust Gap Breaker; the later Locust Spring mine closed with the Locust Summit Breaker group in the mid-1950s
 locust-summit-central-breaker,Locust Summit Central Breaker,breaker,Northumberland County,,"Near Locustdale and Mount Carmel, Mount Carmel Township",1930,1955,40.77437,-76.41009,approximate,"Closed 1955, laying off about 1,700 men; the breaker and rotary dump house were demolished in the fall and winter of 2002"
 locustdale-potts-colliery,Locustdale (Potts) Colliery,colliery,At the Schuylkill / Northumberland / Columbia County line,,"Locustdale, on Big Run Creek",1857,1955,40.78083,-76.37514,approximate,"Closed January 6, 1955; total shipments through 1928 about 10.2 million tons"
 logan-colliery,Logan Colliery,colliery,Columbia County,,"Logan patch, west of Centralia",1880,1930,40.80068,-76.35807,approximate,Colliery and patch gone; reserves strip-mined
-lower-region-breaker,Lower Region Breaker,breaker,Northumberland County,,Shamokin,1942,,40.7946,-76.6134,approximate,"Breaker burned February 21, 1962; a washery is listed from 1963 through 1970. Closing year not found"
+lower-region-breaker,Lower Region Breaker,breaker,Northumberland County,,Shamokin,1942,1970,40.7946,-76.6134,approximate,"Breaker burned February 21, 1962; a washery is listed from 1963 through 1970. Closing year not found"
 luke-fidler-colliery,Luke Fidler Colliery,colliery,Northumberland County,,Shamokin / Coal Run,1850,1928,40.79002,-76.53883,approximate,"Abandoned December 1928 by the Susquehanna Collieries Company, along with the connected Hickory Swamp Slope near Coal Run"
 mahanoy-city-colliery,Mahanoy City Colliery,colliery,Schuylkill County,,"Mahanoy City, at the north edge of the borough",1860,1953,40.81603,-76.14422,approximate,"All mining stopped March 15, 1953; the breaker was razed in 1936"
 mammoth-colliery-ashland,Mammoth Colliery (Ashland),colliery,Schuylkill County,,North side of Ashland,,,40.7857,-76.3452,approximate,Gone
@@ -101,28 +104,28 @@ monitor-colliery,Monitor Colliery,colliery,Northumberland County,,Locust Gap,186
 montana-colliery,Montana Colliery,colliery,Columbia County,,"Aristes (called Montana until 1897), Conyngham Township, about a mile north of Centralia",1879,1883,40.8176,-76.3412,approximate,No longer standing; site not checked
 morea-colliery,Morea Colliery,colliery,Schuylkill County,,Morea (Mahanoy Township),1888,1972,40.78498,-76.17082,approximate,Breaker gone; a skeleton of it still stood in 1988
 morris-colliery,Morris Colliery,colliery,Schuylkill County,,"East of Mahanoy City, by the Mahanoy tunnel",,1879,40.8208,-76.1063,approximate,Gone
-morris-ridge-colliery,Morris Ridge Colliery,colliery,Columbia County,,"Conyngham Township, between Mount Carmel and Centralia",1881,,40.807,-76.3743,approximate,Gone
+morris-ridge-colliery,Morris Ridge Colliery,colliery,Columbia County,,"Conyngham Township, between Mount Carmel and Centralia",1881,1895,40.807,-76.3743,approximate,Gone
 morton-colliery,Morton Colliery,colliery,Northumberland County,,"Atlas, Mount Carmel Township",1870,1877,40.7973,-76.424,approximate,Abandoned
 mount-carmel-colliery,Mount Carmel Colliery,colliery,Northumberland County,,East end of Mount Carmel (Stuartsville),1858,1905,40.79822,-76.40163,approximate,"Replaced by the Sayre Colliery, whose shaft was sunk just north of it; the site was later strip-mined"
-mount-franklin-colliery,Mount Franklin Colliery,colliery,Northumberland County,,"South-east of Shamokin, near Excelsior",1870,,40.7604,-76.4999,approximate,Gone
+mount-franklin-colliery,Mount Franklin Colliery,colliery,Northumberland County,,"South-east of Shamokin, near Excelsior",1870,1871,40.7604,-76.4999,approximate,Gone
 natalie-colliery,Natalie Colliery,colliery,Northumberland County,,"Natalie (Mount Carmel Township), north-west of Mount Carmel",1890,1947,40.8182,-76.46724,approximate,Former colliery beside the patch village of Natalie
 neilson-colliery,Neilson Colliery,colliery,Northumberland County,,Shamokin,1884,1938,40.7821,-76.561,approximate,Abandoned
 new-boston-colliery,New Boston Colliery,colliery,Schuylkill County,,"New Boston (Mahanoy Township), south of Mahanoy City",1864,1949,40.79617,-76.14851,approximate,Breaker gone
 north-ashland-colliery,North Ashland Colliery,colliery,Columbia County,,"Big Mine Run, between Centralia and Ashland",,1899,40.8031,-76.3199,approximate,"Abandoned by the Reading on January 1, 1899; the lease was then worked with Continental and Centralia"
 north-franklin-1-colliery,North Franklin No. 1 Colliery,colliery,Northumberland County,,"Trevorton (Zerbe Township), at the mouth of Zerbe Gap southwest of town",1870,1929,40.77623,-76.68381,approximate,Abandoned c. 1929; breaker gone
 north-franklin-2-colliery,North Franklin No. 2 Colliery,colliery,Northumberland County,,"Trevorton (Zerbe Township), about a mile south of town on Zerbe Run",1878,1929,40.7706,-76.6791,approximate,Abandoned; breaker gone
-north-line-breaker,North Line Breaker,breaker,Northumberland County,,Shamokin,1940,,40.7765,-76.5741,approximate,"Burned June 26, 1965; a North Line Breaker is still listed as working in 1966. Rebuilding and closing year not confirmed"
+north-line-breaker,North Line Breaker,breaker,Northumberland County,,Shamokin,1940,1966,40.7765,-76.5741,approximate,"Burned June 26, 1965; a North Line Breaker is still listed as working in 1966. Rebuilding and closing year not confirmed"
 north-mahanoy-colliery,North Mahanoy Colliery,colliery,Schuylkill County,,"Mahanoy City, just north of the borough",1858,1931,40.82027,-76.13934,approximate,"Mining stopped January 7, 1931 and the mine was left to flood; breaker and boiler house removed in 1935"
 oak-hollow-colliery,Oak Hollow Colliery,colliery,Schuylkill County,,East of Mahanoy City,,,40.8145,-76.1205,approximate,Gone
 oakdale-colliery,Oakdale Colliery,colliery,Schuylkill County,,West side of Shenandoah,,,40.8205,-76.2126,approximate,Gone
 old-diamond-colliery,Old Diamond Colliery,colliery,Northumberland County,,Locust Gap (Mount Carmel Township),1855,1869,40.7774,-76.447,approximate,"Abandoned; the drift mouths are marked on the state's 1886 survey, and the ground was later strip-mined"
-oneida-colliery,Oneida Colliery,colliery,Schuylkill County,,"Oneida, north of Sheppton",1890,,40.9101,-76.1232,approximate,Breaker abandoned in March 1909; mining went on and the ground was later strip-mined
-packer-no-3-colliery,Packer No. 3 Colliery,colliery,Schuylkill County,,"Weston Place, west of Shenandoah",1865,,40.81837,-76.22277,approximate,Breaker removed in 1906; Weston was later built on its site
+oneida-colliery,Oneida Colliery,colliery,Schuylkill County,,"Oneida, north of Sheppton",1890,1918,40.9101,-76.1232,approximate,Breaker abandoned in March 1909; mining went on and the ground was later strip-mined
+packer-no-3-colliery,Packer No. 3 Colliery,colliery,Schuylkill County,,"Weston Place, west of Shenandoah",1865,1906,40.81837,-76.22277,approximate,Breaker removed in 1906; Weston was later built on its site
 packer-no-4-colliery,Packer No. 4 Colliery,colliery,Schuylkill County,,Lost Creek,1875,1933,40.81387,-76.22977,approximate,Breaker no longer standing
-packer-no-5-colliery,Packer No. 5 Colliery,colliery,Schuylkill County,,"Rappahannock, between Girardville and Lost Creek",1884,,40.8,-76.2677,approximate,Gone
-park-colliery,Park Colliery,colliery,Schuylkill County,,"Park Place and Trenton, east of Mahanoy City",1884,,40.8354,-76.0921,approximate,Breaker torn down; only foundations were left by September 1938
+packer-no-5-colliery,Packer No. 5 Colliery,colliery,Schuylkill County,,"Rappahannock, between Girardville and Lost Creek",1884,1947,40.8,-76.2677,approximate,Gone
+park-colliery,Park Colliery,colliery,Schuylkill County,,"Park Place and Trenton, east of Mahanoy City",1884,1953,40.8354,-76.0921,approximate,Breaker torn down; only foundations were left by September 1938
 park-no-1-colliery,Park No. 1 Colliery,colliery,Schuylkill County,,"Between Bowmans and Park Place, north-east of Mahanoy City",,,40.8347,-76.1185,approximate,Surface plant gone
-peerless-colliery,Peerless Colliery,colliery,Northumberland County,,South edge of Shamokin,1877,,40.7794,-76.5502,approximate,Coal went to the Henry Clay breaker from 1886
+peerless-colliery,Peerless Colliery,colliery,Northumberland County,,South edge of Shamokin,1877,1895,40.7794,-76.5502,approximate,Coal went to the Henry Clay breaker from 1886
 pennsylvania-colliery,Pennsylvania Colliery,colliery,Northumberland County,,"West of Green Ridge, near Mount Carmel / Atlas",1879,1941,40.79728,-76.44597,approximate,Closed (date not recorded; estimated c. 1950); last known working c. 1935 as the preparation plant for coal from the Hickory Swamp Slope near Coal Run
 pine-creek-colliery,Pine Creek Colliery,colliery,Schuylkill County,,"Park Place, east of Mahanoy City",,,40.8376,-76.0927,approximate,Gone
 plank-ridge-colliery,Plank Ridge Colliery,colliery,Schuylkill County,,East side of Shenandoah,1860,1884,40.8198,-76.19517,approximate,Breaker no longer standing
@@ -151,15 +154,16 @@ staffordshire-colliery,Staffordshire Colliery,colliery,Schuylkill County,,North 
 stanton-colliery,Stanton Colliery,colliery,Schuylkill County,,"East of Mahanoy Plane, north side of Mahanoy Creek",1870,1916,40.79674,-76.23081,approximate,Breaker no longer standing
 sterling-colliery,Sterling Colliery,colliery,Northumberland County,,"Shamokin (Coal Township), adjoining the Henry Clay and Burnside collieries",1876,1933,40.7722,-76.5652,approximate,Adjoined the Burnside Colliery workings; in 1933 a drainage tunnel was driven to keep Burnside's water from flowing into Sterling's workings
 suffolk-colliery,Suffolk Colliery,colliery,Schuylkill County,,"Suffolk, north of St. Nicholas on Waste House Run",1860,1941,40.809,-76.17786,approximate,"Mining stopped February 6, 1941; the last buildings were removed in 1940 and 1945"
-tomhicken-colliery,Tomhicken Colliery,colliery,Luzerne County,,"Tomhicken, Black Creek valley",1881,,40.95897,-76.11299,approximate,Gone
-tunnel-colliery,Tunnel Colliery,colliery,Schuylkill County,,Ashland,1856,,40.7801,-76.3328,approximate,Gone
+tomhicken-colliery,Tomhicken Colliery,colliery,Luzerne County,,"Tomhicken, Black Creek valley",1881,1898,40.95897,-76.11299,approximate,Gone
+tunnel-colliery,Tunnel Colliery,colliery,Schuylkill County,,Ashland,1856,1888,40.7801,-76.3328,approximate,Gone
 tunnel-ridge-colliery,Tunnel Ridge Colliery,colliery,Schuylkill County,,"West end of Mahanoy City, south side of Mahanoy Creek (Cole's Patch)",1862,1931,40.80664,-76.15569,approximate,Mining stopped in October 1931; breaker gone
 turkey-run-colliery,Turkey Run Colliery,colliery,Schuylkill County,,"Turkey Run, south-west of Shenandoah",1869,1900,40.81258,-76.21,approximate,Breaker no longer standing
 vulcan-colliery,Vulcan Colliery,colliery,Schuylkill County,,"Vulcan, east of Mahanoy City",1893,1912,40.8113,-76.1123,approximate,Breaker torn down in 1912
 webster-colliery,Webster Colliery,colliery,Schuylkill County,,"South-west side of Mahanoy City, near West Maple Street",,1883,40.8099,-76.1416,approximate,Gone
 west-bear-ridge-colliery,West Bear Ridge Colliery,colliery,Schuylkill County,,"Gilberton borough, near the foot of the Mahanoy Plane",1863,1913,40.79392,-76.24869,approximate,Breaker no longer standing
 west-lehigh-colliery,West Lehigh Colliery,colliery,Schuylkill County,,"Shoemakers, north of Mahanoy City",1864,1884,40.83198,-76.13371,approximate,Breaker gone
+robinsons-west-lehigh-colliery,West Lehigh Colliery (Robinson's),colliery,Schuylkill County,,"North of Mahanoy City, on Coal Run",1870,1875,40.8273,-76.143,approximate,Abandoned by 1883
 west-shenandoah-colliery,West Shenandoah Colliery,colliery,Schuylkill County,,West end of Shenandoah,1869,1928,40.81628,-76.20948,approximate,Breaker no longer standing
 weston-colliery,Weston Colliery,colliery,Schuylkill County,,"Weston Place, north slope of the Shenandoah valley west of Shenandoah",1913,1939,40.81837,-76.22277,approximate,Breaker no longer standing
-william-penn-colliery,William Penn Colliery,colliery,Schuylkill County,,"William Penn, West Mahanoy Township",1864,,40.80656,-76.22605,approximate,Breaker no longer standing
+william-penn-colliery,William Penn Colliery,colliery,Schuylkill County,,"William Penn, West Mahanoy Township",1864,1945,40.80656,-76.22605,approximate,Breaker no longer standing
 yatesville-colliery,Yatesville Colliery,colliery,Schuylkill County,,"Yatesville, northwest of Mahanoy City",1863,1885,40.82187,-76.16497,approximate,Abandoned by 1886; breaker gone
